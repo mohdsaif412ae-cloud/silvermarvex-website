@@ -511,6 +511,20 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
   .splash-word{top:50%;bottom:auto;transform:translateY(-50%);padding:14px 0;
     filter:drop-shadow(0 2px 0 rgba(255,255,255,.9)) drop-shadow(0 0 18px rgba(253,247,236,.95)) drop-shadow(0 10px 24px rgba(90,70,40,.22))}
 }
+
+/* v14: same Burj splash on laptops; moving services strip removed */
+.ticker{display:none}
+.hero .skyline{display:none}
+@media (min-width:821px){
+  .splash{display:block;position:relative;height:100vh;min-height:620px;overflow:hidden;background:#f3e9d8}
+  .splash-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+  .splash::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(180deg,rgba(243,233,216,0),#f3e9d8);pointer-events:none;z-index:1}
+  .splash-word{position:absolute;z-index:2;left:0;right:0;top:50%;transform:translateY(-50%);margin:0;text-align:center;white-space:nowrap;
+    font:800 clamp(64px,7.4vw,120px)/1 var(--text);letter-spacing:-.03em;text-transform:uppercase;
+    background:linear-gradient(180deg,#a7b0bd,#3b4250 55%,#8d96a4);-webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 2px 0 rgba(255,255,255,.9)) drop-shadow(0 0 26px rgba(253,247,236,.95)) drop-shadow(0 14px 30px rgba(90,70,40,.22))}
+  .splash-word b{font-weight:800;background:linear-gradient(180deg,#ea5157,#a3161d);-webkit-background-clip:text;background-clip:text;color:transparent}
+}
 </style>
 
 <script>if (location.hash === '#night') document.documentElement.classList.add('night');</script>
@@ -525,7 +539,7 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
 </header>
 <main id="top">
 <section class="splash" aria-label="Silver Marvex">
-  <img class="splash-img" src="assets/splash-burj.webp" alt="" width="864" height="1536" fetchpriority="high">
+  <picture><source media="(min-width: 821px)" srcset="assets/splash-burj-wide.webp" width="1536" height="864"><img class="splash-img" src="assets/splash-burj.webp" alt="" width="864" height="1536" fetchpriority="high"></picture>
   <h2 class="splash-word">Silver <b>Marvex</b></h2>
 </section>
 <section class="hero" id="hero" aria-label="Silver Marvex">
@@ -548,10 +562,6 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
     <img src="assets/card-hvac-full.jpg" alt=""><img src="assets/card-elec.jpg" alt=""><img src="assets/card-wiring.jpg" alt=""><img src="assets/card-plumbing.jpg" alt=""><img src="assets/card-pump.jpg" alt="">
   </div>
   <div class="hero-bottom">
-    <div class="ticker" aria-hidden="true"><div class="ticker-track">
-      <span>Air-conditioning</span><span>Ventilation</span><span>Electrical boards</span><span>House wiring</span><span>Plumbing</span><span>Pumps</span><span>False ceiling</span><span>Painting &amp; tiling</span><span>Carpentry</span><span>Building cleaning</span>
-      <span>Air-conditioning</span><span>Ventilation</span><span>Electrical boards</span><span>House wiring</span><span>Plumbing</span><span>Pumps</span><span>False ceiling</span><span>Painting &amp; tiling</span><span>Carpentry</span><span>Building cleaning</span>
-    </div></div>
         <div class="hero-copy">
       <p class="mono">Technical services · Dubai</p>
       <h1><span>We cool, wire and plumb</span> <span class="dim">the buildings Dubai lives in.</span></h1>
