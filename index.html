@@ -1,0 +1,1296 @@
+<title>Silver Marvex</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Silver Marvex Technical Services L.L.C, Dubai: air-conditioning, ventilation, electrical, house wiring, plumbing, pumps and fit-out works.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Tajawal:wght@500&display=swap">
+<style>
+/* Layout: a full-screen ribbon of real part photos, then three pinned scenes where photographed parts fly in and bolt together, then a calm brochure. */
+:root{
+  color-scheme:light;
+  --ice:#f2f5f9;
+  --paper:#ffffff;
+  --ink:#0d1726;
+  --slate:#5a6a7f;
+  --steel:#8794a6;
+  --dim:#7b8aa0;
+  --rule:#dde4ed;
+  --blue:#1d5fd6;
+  --blue-soft:#e4edfc;
+  --red:#d42a31;
+  --red-soft:#fde9ea;
+  --display:"Geist","Helvetica Neue",Arial,system-ui,sans-serif;
+  --text:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Geist Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --arabic:"Tajawal","Geeza Pro","Segoe UI",sans-serif;
+  --gutter:max(16px,env(safe-area-inset-left,0px));
+  --gutter-r:max(16px,env(safe-area-inset-right,0px));
+  --wrap:1240px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--ice);color:var(--ink);font:400 16px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--ice)}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.035em;line-height:1.02;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+.eyebrow{font:500 12px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px/1 var(--text);padding:14px 20px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 24px rgba(29,95,214,.28)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 30px rgba(29,95,214,.34)}
+.btn-ghost{background:rgba(255,255,255,.85);color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule)}
+
+/* ---------- hero: ribbon ---------- */
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;background:
+  radial-gradient(900px 500px at 15% 105%,rgba(212,42,49,.10),transparent 70%),
+  radial-gradient(900px 600px at 85% 100%,rgba(29,95,214,.12),transparent 70%),
+  radial-gradient(1400px 700px at 50% -10%,#ffffff,transparent 70%),var(--ice)}
+#ribbon{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;opacity:0;transition:opacity 1.1s cubic-bezier(.2,.7,.2,1)}
+#ribbon.ready{opacity:1}
+#ribbon.drag{cursor:grabbing}
+.hero-top{position:absolute;z-index:3;top:calc(env(safe-area-inset-top,0px) + 18px);left:max(var(--gutter),calc((100vw - 1440px)/2));right:max(var(--gutter-r),calc((100vw - 1440px)/2));display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.logo{display:block;width:clamp(150px,17vw,250px)}
+.logo img{width:100%;height:auto;display:block;filter:drop-shadow(0 1px 1.5px rgba(13,23,38,.55))}
+.hero-top .mid{color:var(--slate);white-space:nowrap;line-height:1}
+.hero-top nav{justify-self:end;display:flex;gap:4px;align-items:center}
+.hero-top nav a{display:inline-flex;align-items:center;white-space:nowrap;height:42px;padding:0 16px;border-radius:999px;text-decoration:none;color:var(--ink);font:500 13px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;transition:background .2s,color .2s,box-shadow .2s}
+.hero-top nav a sup{color:var(--steel);font-size:10px;margin-left:3px;position:relative;top:-5px;vertical-align:baseline}
+.hero-top nav a:hover{background:var(--blue-soft);color:var(--blue)}
+.hero-top nav a.cta{background:var(--blue);color:#fff;margin-left:8px;box-shadow:0 6px 20px rgba(29,95,214,.35)}
+.hero-top nav a.cta:hover{background:#2b6cf0;color:#fff}
+.hero-bottom{position:absolute;z-index:3;left:var(--gutter);right:var(--gutter-r);bottom:calc(env(safe-area-inset-bottom,0px) + 26px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;pointer-events:none}
+.hero-bottom > *{pointer-events:auto}
+.hero-bottom .mono{color:var(--slate);margin-bottom:12px}
+.hero h1{font-size:clamp(34px,4.6vw,66px);max-width:15ch;font-weight:600}
+.hero h1 .dim{color:var(--dim)}
+.hero h1 span{display:inline;animation:sharpen 1.4s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 span:nth-child(2){animation-delay:.25s}
+@keyframes sharpen{from{filter:blur(10px);opacity:.25}to{filter:none;opacity:1}}
+.hero .ar{font:500 16px var(--arabic);color:var(--steel);margin-top:14px;direction:rtl;text-align:left;unicode-bidi:plaintext}
+.hero-cta{display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.drag-hint{color:var(--slate);display:flex;align-items:center;gap:10px}
+.drag-hint i{display:block;width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--slate))}
+.no-webgl #ribbon{display:none}
+.ribbon-fallback{display:none}
+.no-webgl .ribbon-fallback{display:flex;position:absolute;left:0;right:0;top:22%;gap:16px;overflow-x:auto;padding:0 var(--gutter)}
+.ribbon-fallback img{height:36vh;border-radius:4px}
+
+
+/* ---------- floating header after the hero ---------- */
+.float{position:fixed;z-index:50;top:calc(env(safe-area-inset-top,0px) + 12px);left:50%;transform:translate(-50%,-160%);transition:transform .45s cubic-bezier(.2,.7,.2,1);display:flex;align-items:center;gap:6px;padding:6px 6px 6px 14px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 1px 0 rgba(13,23,38,.04),0 10px 30px rgba(13,23,38,.10);max-width:calc(100vw - 32px)}
+.float.show{transform:translate(-50%,0)}
+.float img{height:28px;width:auto;display:block;margin-right:10px}
+.float a.l{font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:12px 10px;border-radius:999px}
+.float a.l:hover{background:var(--blue-soft)}
+.float .btn{padding:11px 16px;font-size:14px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sr-only:focus-within{position:absolute;z-index:5;left:16px;top:120px;width:auto;height:auto;clip:auto;background:#fff;padding:12px 16px;border-radius:10px;box-shadow:0 10px 30px rgba(13,23,38,.15)}
+.sr-only:focus-within ul{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+
+/* ---------- night hero preview (open the page with #night) ---------- */
+.night .hero{background:radial-gradient(1200px 520px at 50% -18%,#1d1730,transparent 72%),radial-gradient(900px 420px at 10% 112%,rgba(212,42,49,.10),transparent 70%),radial-gradient(900px 420px at 90% 112%,rgba(29,95,214,.12),transparent 70%),linear-gradient(180deg,#141020,#0a090c 60%)}
+.night .hero h1{color:#f3f6fb}
+.night .hero h1 .dim{color:#7e8aa0}
+.night .hero-top nav a{color:#e6ebf3}
+.night .hero-top nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.night .hero-top nav a.cta{color:#fff}
+.night .hero-top nav a.cta:hover{background:#2b6cf0}
+.night .hero-top .mid,.night .hero-bottom .mono,.night .drag-hint{color:#9aa6b8}
+.night .drag-hint i{background:linear-gradient(90deg,transparent,#9aa6b8)}
+.night .logo img{filter:drop-shadow(0 2px 10px rgba(0,0,0,.45))}
+.night body::before,.night body:before{background:#0a090c}
+
+
+/* footer + floating menu in the same night blue */
+.night footer{background:radial-gradient(900px 400px at 10% 120%,rgba(212,42,49,.10),transparent 70%),radial-gradient(900px 500px at 90% 120%,rgba(29,95,214,.12),transparent 70%),#0a090c;border-top:0;color:#e6ebf3}
+.night footer img{filter:drop-shadow(0 2px 10px rgba(0,0,0,.45))}
+.night footer .meta{color:#9aa6b8}
+.night footer .meta b{color:#fff}
+.night footer .lic{color:#7e8aa0}
+.night .float{background:rgba(10,9,12,.86);box-shadow:0 10px 30px rgba(10,9,12,.25),inset 0 0 0 1px rgba(255,255,255,.06)}
+.night .float a.l{color:#e6ebf3}
+.night .float a.l:hover{background:rgba(255,255,255,.1)}
+
+/* ---------- assembly scenes ---------- */
+.scene{position:relative;height:var(--len,340svh)}
+.scene .pin{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden}
+.scene canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scene.alt .pin{background:linear-gradient(180deg,#ffffff,#eef3f9)}
+.scene:not(.alt) .pin{background:linear-gradient(180deg,#eef3f9,#f6f8fb)}
+.scene .copy{position:absolute;z-index:2;left:max(var(--gutter),calc((100vw - var(--wrap))/2 + 16px));top:0;bottom:0;width:min(420px,36vw);display:flex;flex-direction:column;justify-content:center;gap:18px;pointer-events:none}
+.scene .copy h2{font-size:clamp(32px,3.6vw,54px)}
+.scene .copy .lede{color:var(--slate);font-size:17px;max-width:40ch}
+.steps-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:2px;font:500 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.steps-list li{display:flex;gap:14px;align-items:center;padding:9px 0;border-top:1px solid var(--rule);color:var(--steel);transition:color .3s}
+.steps-list li b{font-weight:500;width:26px;color:inherit}
+.steps-list li.on{color:var(--ink)}
+.steps-list li.on b{color:var(--blue)}
+.steps-list li.done{color:var(--slate)}
+.steps-list li.done::after{content:"";margin-left:auto;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.scene .tag{position:absolute;z-index:3;pointer-events:none;font:500 11px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:rgba(255,255,255,.94);padding:7px 10px;border-radius:6px;box-shadow:0 6px 18px rgba(13,23,38,.14);white-space:nowrap;opacity:0;transition:opacity .3s;transform:translate(-50%,-140%)}
+.scene .tag.on{opacity:1}
+.scene .bar{position:absolute;z-index:2;left:0;right:0;bottom:0;height:3px;background:rgba(29,95,214,.1)}
+.scene .bar span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--red));transform-origin:left;transform:scaleX(0)}
+.scene .pin::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(242,245,249,.96) 0%,rgba(242,245,249,.85) 30%,rgba(242,245,249,0) 46%)}
+.scene .count{position:absolute;z-index:2;right:max(var(--gutter-r),calc((100vw - var(--wrap))/2 + 16px));bottom:28px;color:var(--slate)}
+
+/* ---------- sections ---------- */
+section.band{padding-block:clamp(72px,10vw,128px)}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:24px 64px;align-items:end;margin-bottom:48px}
+.head h2{font-size:clamp(30px,4vw,52px)}
+.head p{color:var(--slate);font-size:17px;max-width:52ch}
+.head .eyebrow{grid-column:1/-1}
+.head p.eyebrow{font-size:12px;color:var(--blue)}
+section[id]{scroll-margin-top:72px}
+
+.facts{background:var(--paper);border-block:1px solid var(--rule)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-block:28px}
+.fact{padding:6px 24px;border-left:1px solid var(--rule);min-width:0}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font:700 26px/1.1 var(--display);letter-spacing:-.02em}
+.fact span{font-size:14px;color:var(--slate)}
+.fact b small{font:500 13px var(--mono);color:var(--blue);letter-spacing:0;margin-left:4px}
+
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--paper);border-radius:18px;padding:26px;box-shadow:0 0 0 1px var(--rule);display:flex;flex-direction:column;gap:12px;min-width:0;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 0 0 1px #c9d6e6,0 18px 40px rgba(15,28,46,.08);transform:translateY(-2px)}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center}
+.card .ic svg{width:24px;height:24px}
+.card h3{font-size:17px;letter-spacing:-.01em;line-height:1.25}
+.card p{font-size:15px;color:var(--slate)}
+.card.lead{grid-column:span 2;grid-row:span 2;padding:34px;background:linear-gradient(160deg,#ffffff 0%,#eef4fd 100%);position:relative;overflow:hidden}
+.card.lead h3{font-size:clamp(22px,2.2vw,30px)}
+.card.lead p{font-size:16px;max-width:46ch}
+.card.lead .ic{width:56px;height:56px;background:var(--blue);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px}
+.chips span{font:500 12px/1 var(--mono);padding:8px 10px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--rule);color:var(--ink)}
+.card.lead .temp{position:absolute;right:-10px;top:18px;font:700 120px/1 var(--display);color:rgba(29,95,214,.06);letter-spacing:-.06em;pointer-events:none}
+.card.wide{grid-column:span 2}
+.card .lic{font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--steel)}
+
+.process{background:var(--paper)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;position:relative}
+.step{padding:28px 28px 8px 0;position:relative;min-width:0}
+.step::before{counter-increment:s;content:"0" counter(s);font:500 13px/1 var(--mono);color:var(--blue);display:block;margin-bottom:22px}
+.step::after{content:"";position:absolute;top:34px;left:34px;right:16px;height:1px;background:linear-gradient(90deg,var(--rule),transparent)}
+.step h3{font-size:19px;margin-bottom:10px;letter-spacing:-.01em}
+.step p{color:var(--slate);font-size:15px}
+
+.calc{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:stretch}
+.calc-box{background:var(--paper);border-radius:22px;padding:32px;box-shadow:0 0 0 1px var(--rule);min-width:0}
+.field{display:flex;flex-direction:column;gap:8px;margin-bottom:22px}
+.field label,.field .lbl{font:600 14px var(--text)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:160px;accent-color:var(--blue)}
+.num{width:110px;font:500 16px var(--mono);padding:10px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--ice);color:var(--ink)}
+.seg{display:inline-flex;background:var(--ice);border-radius:10px;padding:3px;box-shadow:inset 0 0 0 1px var(--rule);flex-wrap:wrap}
+.seg button{font:500 13px var(--text);border:0;background:transparent;padding:8px 12px;border-radius:8px;cursor:pointer;color:var(--slate)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(15,28,46,.12)}
+.result{border-radius:22px;padding:32px;background:var(--ink);color:#fff;display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden;min-width:0}
+.result::after{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(29,95,214,.55),transparent 70%)}
+.result .eyebrow{color:#8fb4ff}
+.big{font:700 clamp(44px,6vw,72px)/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.big small{font:500 18px var(--mono);color:#a9bad3;margin-left:8px;letter-spacing:0}
+.result dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:0;font:500 14px/1.4 var(--mono);color:#c8d4e6;position:relative;z-index:1}
+.result dt{color:#8fb4ff}
+.result dd{margin:0}
+.result .note{font-size:13px;color:#a9bad3;position:relative;z-index:1}
+.result .btn{align-self:flex-start;position:relative;z-index:1}
+
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
+.contact h2{font-size:clamp(30px,4vw,52px)}
+.contact .lede{color:var(--slate);margin-top:16px;max-width:44ch;font-size:17px}
+.lines{margin-top:34px;display:flex;flex-direction:column;gap:2px}
+.line{display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid var(--rule)}
+.line .k{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--steel);width:90px;flex:none}
+.line .v{font-weight:600;font-size:17px;min-width:0;user-select:all}
+.copybtn{margin-left:auto;font:500 12px var(--mono);border:0;background:var(--blue-soft);color:var(--blue);padding:8px 10px;border-radius:8px;cursor:pointer;flex:none}
+form.quote{background:var(--paper);border-radius:22px;padding:32px;box-shadow:0 0 0 1px var(--rule),0 30px 60px rgba(15,28,46,.06);display:grid;grid-template-columns:1fr 1fr;gap:16px;min-width:0}
+form.quote .full{grid-column:1/-1}
+form.quote label{display:flex;flex-direction:column;gap:6px;font:600 13px var(--text);min-width:0}
+form.quote input,form.quote select,form.quote textarea{font:400 16px var(--text);padding:12px 14px;border-radius:12px;border:1px solid var(--rule);background:var(--ice);color:var(--ink);width:100%}
+form.quote textarea{min-height:110px;resize:vertical}
+form.quote input:focus,form.quote select:focus,form.quote textarea:focus{outline:2px solid var(--blue);outline-offset:0;background:#fff}
+form.quote .btn{justify-content:center}
+.small{font-size:13px;color:var(--slate)}
+
+footer{background:var(--paper);border-top:1px solid var(--rule)}
+footer .wrap{padding-block:48px;display:grid;grid-template-columns:auto 1fr auto;gap:32px;align-items:center}
+footer img{width:280px;max-width:100%;height:auto;filter:drop-shadow(0 1px 1.5px rgba(15,28,46,.55))}
+footer .meta{font-size:14px;color:var(--slate);display:flex;flex-direction:column;gap:4px}
+footer .meta b{color:var(--ink);font-weight:600}
+footer .lic{font:500 12px var(--mono);color:var(--steel);text-align:right}
+
+
+
+
+/* ========== premium night system: navy + brushed silver, carried through every section ========== */
+html.night{
+  color-scheme:dark;
+  --ice:#0a090c;
+  --paper:#110e17;
+  --ink:#eef2f8;
+  --slate:#a3aec0;
+  --steel:#7c889c;
+  --dim:#7e8aa0;
+  --rule:rgba(220,228,240,.10);
+  --blue-soft:rgba(90,140,240,.14);
+  --red-soft:rgba(212,42,49,.14);
+  --silver:linear-gradient(180deg,#ffffff 0%,#dfe4ec 38%,#a9b3c2 62%,#e8ecf2 100%);
+  --silver-ink:#c3cbd7;
+  --accent:#7ea8ff;
+}
+.night body{background:#0a090c}
+/* fine film grain: kills the flat "web gradient" look */
+.night body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.night ::selection{background:rgba(126,168,255,.35);color:#fff}
+
+/* silver headings */
+.night .hero h1 span:first-child,.night .scene .copy h2,.night .head h2,.night .contact h2{background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.night .hero h1{font-weight:500;letter-spacing:-.04em}
+.night .hero h1 .dim{color:#6f7b90;-webkit-text-fill-color:#6f7b90}
+.night h2{font-weight:500;letter-spacing:-.04em}
+
+/* eyebrows: silver with a hairline lead-in */
+.night .eyebrow,.night .head p.eyebrow{color:var(--silver-ink);display:inline-flex;align-items:center;gap:12px;letter-spacing:.18em}
+.night .eyebrow::before{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,#c3cbd7)}
+.night .head .eyebrow{justify-self:start}
+
+/* buttons */
+.night .btn-primary{background:linear-gradient(180deg,#2f72ea,#1a55c4);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 30px rgba(29,95,214,.32)}
+.night .btn-primary:hover{background:linear-gradient(180deg,#3b7df2,#1f5dd0)}
+.night .btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px rgba(220,228,240,.22)}
+.night .hero-top nav a.cta{background:linear-gradient(180deg,#2f72ea,#1a55c4);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 8px 24px rgba(29,95,214,.35)}
+.night .hero-top nav{padding:4px;border-radius:999px;background:rgba(255,255,255,.035);box-shadow:inset 0 0 0 1px rgba(220,228,240,.09);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.night .hero-top nav a.cta{margin-left:4px}
+.night .hero-top nav a{height:40px}
+
+/* scenes: a dark studio with a soft key light behind the product */
+.night .scene .pin,.night .scene.alt .pin,.night .scene:not(.alt) .pin{background:
+  radial-gradient(60% 70% at 68% 46%,rgba(175,165,200,.12),transparent 70%),
+  radial-gradient(40% 30% at 70% 92%,rgba(29,95,214,.12),transparent 70%),
+  linear-gradient(180deg,#0f0c15,#0a090c)}
+.night .scene .pin::before{background:linear-gradient(90deg,rgba(10,9,12,.95) 0%,rgba(10,9,12,.8) 30%,rgba(10,9,12,0) 46%)}
+.night .scene + .scene .pin{box-shadow:inset 0 1px 0 rgba(220,228,240,.06)}
+.night .steps-list li{border-top-color:rgba(220,228,240,.09)}
+.night .steps-list li.on b,.night .fact b small,.night .step::before{color:var(--accent)}
+.night .steps-list li.done::after{background:var(--silver)}
+.night .scene .tag{background:rgba(20,16,27,.88);color:#eef2f8;box-shadow:0 8px 24px rgba(0,0,0,.4),inset 0 0 0 1px rgba(220,228,240,.12);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.night .scene .bar{background:rgba(220,228,240,.06);height:2px}
+.night .scene .bar span{background:linear-gradient(90deg,#8e99a9,#ffffff 60%,#c3cbd7)}
+
+/* facts strip */
+.night .facts{background:linear-gradient(180deg,#110e17,#0a090c);border-color:rgba(220,228,240,.08)}
+.night .fact b{background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;font-weight:600}
+.night .fact b small{-webkit-text-fill-color:var(--accent)}
+
+/* cards: dark glass with a hairline and a top highlight */
+.night .card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));box-shadow:inset 0 0 0 1px rgba(220,228,240,.09),inset 0 1px 0 rgba(255,255,255,.06)}
+.night .card:hover{box-shadow:inset 0 0 0 1px rgba(220,228,240,.2),inset 0 1px 0 rgba(255,255,255,.1),0 24px 50px rgba(0,0,0,.35)}
+.night .card .ic{background:rgba(220,228,240,.06);color:#dfe4ec;box-shadow:inset 0 0 0 1px rgba(220,228,240,.12)}
+.night .card.lead{background:radial-gradient(80% 70% at 100% 0%,rgba(29,95,214,.22),transparent 70%),linear-gradient(160deg,#17131f,#0e0c13)}
+.night .card.lead .ic{background:linear-gradient(180deg,#2f72ea,#1a55c4);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.22)}
+.night .card.lead .temp{color:transparent;-webkit-text-stroke:1px rgba(220,228,240,.12)}
+.night .chips span{background:transparent;box-shadow:inset 0 0 0 1px rgba(220,228,240,.14);color:#dfe4ec}
+.night .card .lic{color:var(--silver-ink)}
+
+/* process + sizing + contact */
+.night .process{background:linear-gradient(180deg,#110e17,#0a090c)}
+.night .step::after{background:linear-gradient(90deg,rgba(220,228,240,.14),transparent)}
+.night .calc-box{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.015));box-shadow:inset 0 0 0 1px rgba(220,228,240,.09)}
+.night .num{background:#0a090c;border-color:rgba(220,228,240,.14)}
+.night .seg{background:#0a090c;box-shadow:inset 0 0 0 1px rgba(220,228,240,.12)}
+.night .seg button[aria-pressed=true]{background:rgba(220,228,240,.12);color:#fff;box-shadow:inset 0 0 0 1px rgba(220,228,240,.18)}
+.night input[type=range]{accent-color:#c3cbd7}
+.night .result{background:radial-gradient(80% 70% at 100% 100%,rgba(29,95,214,.35),transparent 70%),linear-gradient(160deg,#17131f,#0e0c13);box-shadow:inset 0 0 0 1px rgba(220,228,240,.12)}
+.night .result::after{display:none}
+.night .big{background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.night .big small{-webkit-text-fill-color:#a9bad3}
+.night .result .eyebrow{color:var(--silver-ink)}
+.night .result dt{color:var(--accent)}
+.night .contact{background:radial-gradient(50% 60% at 85% 40%,rgba(29,95,214,.10),transparent 70%),#0a090c!important}
+.night .line{border-top-color:rgba(220,228,240,.09)}
+.night .copybtn{background:rgba(220,228,240,.08);color:#dfe4ec;box-shadow:inset 0 0 0 1px rgba(220,228,240,.14)}
+.night form.quote{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));box-shadow:inset 0 0 0 1px rgba(220,228,240,.1),0 40px 80px rgba(0,0,0,.35)}
+.night form.quote input,.night form.quote select,.night form.quote textarea{background:rgba(5,9,16,.6);border-color:rgba(220,228,240,.12);color:#eef2f8}
+.night form.quote input::placeholder,.night form.quote textarea::placeholder{color:#6f7b90}
+.night form.quote input:focus,.night form.quote select:focus,.night form.quote textarea:focus{background:rgba(5,9,16,.85);outline-color:#7ea8ff}
+.night footer{box-shadow:inset 0 1px 0 rgba(220,228,240,.08)}
+.night :focus-visible{outline-color:#7ea8ff}
+@media (max-width:820px){
+  .night .scene .pin::after{background:linear-gradient(180deg,rgba(10,9,12,0),rgba(10,9,12,.95) 40%,#0a090c)}
+  .night .scene .pin::before{display:none}
+  .night .scene .pin{background:radial-gradient(90% 50% at 50% 34%,rgba(175,165,200,.12),transparent 70%),linear-gradient(180deg,#0f0c15,#0a090c)}
+}
+
+@media (max-width:1320px){
+  .hero-top .mid{display:none}
+  .hero-top{grid-template-columns:1fr auto}
+}
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .card.lead{grid-row:auto}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-top .mid{display:none}
+  .hero-top{grid-template-columns:1fr auto}
+}
+@media (max-width:820px){
+  .hero-top nav a:not(.cta){display:none}
+  .float a.l{display:none}
+  .float img{height:24px}
+  .hero-bottom{flex-direction:column;align-items:flex-start}
+  .hero-cta{align-items:flex-start}
+  .drag-hint{display:none}
+  .scene .copy{left:var(--gutter);right:var(--gutter-r);width:auto;top:auto;bottom:0;justify-content:flex-end;padding-bottom:40px;gap:10px}
+  .scene .pin::before{display:none}
+  .scene .pin::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(180deg,rgba(242,245,249,0),rgba(242,245,249,.95) 40%,#f2f5f9);z-index:1}
+  .scene .copy h2{font-size:clamp(26px,7.4vw,34px)}
+  .scene .copy .lede{font-size:15px}
+  .steps-list{display:none}
+  .scene .pin::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(242,245,249,.96) 0%,rgba(242,245,249,.85) 30%,rgba(242,245,249,0) 46%)}
+.scene .count{display:none}
+  .head{grid-template-columns:1fr;margin-bottom:32px}
+  .facts .wrap{grid-template-columns:repeat(2,1fr);gap:18px 0}
+  .fact:nth-child(3){border-left:0;padding-left:0}
+  .calc,.contact .wrap{grid-template-columns:1fr}
+  .contact .wrap{gap:36px}
+  footer .wrap{grid-template-columns:1fr;text-align:left}
+  footer .lic{text-align:left}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .card.lead,.card.wide{grid-column:auto}
+  .card.lead .temp{font-size:84px}
+  .steps{grid-template-columns:1fr}
+  .step::after{display:none}
+  form.quote{grid-template-columns:1fr;padding:22px}
+  .calc-box,.result{padding:24px}
+  .line .k{width:70px}
+}
+
+/* ========== top bar: logo in the corner, liquid-glass menu on the right, same on every section ========== */
+:root{--edge:max(clamp(16px,2.4vw,40px),env(safe-area-inset-left,0px));--edge-r:max(clamp(16px,2.4vw,40px),env(safe-area-inset-right,0px))}
+.float{display:none}
+.hero-top{position:fixed;z-index:50;top:calc(env(safe-area-inset-top,0px) + 16px);left:var(--edge);right:var(--edge-r);display:flex;justify-content:space-between;align-items:center;gap:16px;pointer-events:none}
+.hero-top > *{pointer-events:auto}
+.hero-top .mid{display:none}
+.hero-bottom{left:var(--edge);right:var(--edge-r)}
+.logo{width:clamp(138px,12.5vw,200px);padding:0;border-radius:999px;transition:width .45s cubic-bezier(.2,.7,.2,1),padding .45s cubic-bezier(.2,.7,.2,1),background .45s,box-shadow .45s}
+.hero-top nav{gap:2px;padding:5px;border-radius:999px;transition:background .3s}
+.hero-top nav a{height:40px;padding:0 16px}
+.hero-top nav a.cta{margin-left:4px}
+/* the glass recipe: frosted blur, a soft top highlight, a faint rim and a deep shadow */
+.night .hero-top nav,.night .hero-top.scrolled .logo{
+  background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.035) 55%,rgba(255,255,255,.06));
+  backdrop-filter:blur(24px) saturate(180%);-webkit-backdrop-filter:blur(24px) saturate(180%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(255,255,255,.06),inset 0 0 0 1px rgba(255,255,255,.08),0 12px 34px rgba(0,0,0,.38)}
+.night .hero-top nav a{color:rgba(244,246,250,.88)}
+.night .hero-top nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.night .hero-top nav a.cta{background:linear-gradient(180deg,rgba(84,140,255,.62),rgba(29,95,214,.5));color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 0 0 1px rgba(140,180,255,.25),0 6px 18px rgba(29,95,214,.3)}
+.night .hero-top nav a.cta:hover{background:linear-gradient(180deg,rgba(100,152,255,.75),rgba(40,108,230,.62))}
+.hero-top.scrolled .logo{width:clamp(118px,9.5vw,150px);padding:7px 16px}
+.night .logo img{filter:drop-shadow(0 2px 8px rgba(0,0,0,.45))}
+/* light theme keeps the same layout with a pale glass */
+html:not(.night) .hero-top nav,html:not(.night) .hero-top.scrolled .logo{background:rgba(255,255,255,.6);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px rgba(13,23,38,.06),0 10px 30px rgba(13,23,38,.12)}
+@media (max-width:820px){
+  .hero-top{top:calc(env(safe-area-inset-top,0px) + 12px)}
+  .logo{width:128px}
+  .hero-top.scrolled .logo{width:112px;padding:6px 12px}
+  .hero-top nav{padding:4px}
+  .hero-top nav a.cta{height:38px;padding:0 14px;margin-left:0}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .scene{height:auto}
+  .scene .pin{position:relative}
+  .hero h1 span{animation:none}
+}
+</style>
+
+<script>if (location.hash !== '#light') document.documentElement.classList.add('night');</script>
+<header class="hero-top" id="top-bar">
+  <a class="logo" href="#top" aria-label="Silver Marvex Technical Services, home"><img src="assets/logo.webp" alt="Silver Marvex Technical Services L.L.C" width="640" height="223"></a>
+  <nav aria-label="Main">
+    <a href="#services">Services<sup>11</sup></a>
+    <a href="#hvac">How it's built</a>
+    <a href="#contact">Contact</a>
+    <a class="cta wa-link" href="https://wa.me/971501199301" target="_blank" rel="noopener">Get a quote</a>
+  </nav>
+</header>
+<main id="top">
+<section class="hero" id="hero" aria-label="Silver Marvex">
+  <canvas id="ribbon" aria-label="A moving ribbon of photographs: HVAC unit, electrical board, house wiring, plumbing, pumps, split AC, ventilation and compressors. Drag to browse, click a photo to jump to it."></canvas>
+  <nav class="sr-only" aria-label="What we work on"><ul>
+    <li><a href="#hvac">Air-conditioning</a></li><li><a href="#electrical">Electrical boards and house wiring</a></li><li><a href="#services">Plumbing</a></li><li><a href="#pumps">Pumps</a></li><li><a href="#services">Split AC service and ventilation</a></li>
+  </ul></nav>
+  <div class="ribbon-fallback" aria-hidden="true">
+    <img src="assets/card-hvac-full.jpg" alt=""><img src="assets/card-elec.jpg" alt=""><img src="assets/card-wiring.jpg" alt=""><img src="assets/card-plumbing.jpg" alt=""><img src="assets/card-pump.jpg" alt="">
+  </div>
+  <div class="hero-bottom">
+    <div>
+      <p class="mono">Technical services · Dubai</p>
+      <h1><span>We cool, wire and plumb</span> <span class="dim">the buildings Dubai lives in.</span></h1>
+      <p class="ar" lang="ar">سلفر مارفيكس للخدمات الفنية ذ.م.م</p>
+    </div>
+    <div class="hero-cta">
+      <span class="drag-hint mono"><i></i>Drag the ribbon</span>
+      <a class="btn btn-primary wa-link" href="https://wa.me/971501199301" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp +971 50 119 9301</a>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="hvac" style="--len:380svh" aria-label="A rooftop air-conditioning unit assembling from its real parts">
+  <div class="pin">
+    <canvas aria-hidden="true"></canvas>
+    <div class="copy">
+      <p class="eyebrow">01 · Air-conditioning</p>
+      <h2>A rooftop unit, part by part.</h2>
+      <p class="lede">Compressors, copper, coils, panels, fans and every screw. We install and service the whole machine, so we know what is inside it.</p>
+      <ol class="steps-list">
+        <li><b>01</b>Chassis & compressors</li><li><b>02</b>Condenser coil</li><li><b>03</b>Frame & access doors</li><li><b>04</b>Top cover & fans</li><li><b>05</b>Screwed & commissioned</li>
+      </ol>
+    </div>
+    <div class="tag"></div>
+    <span class="count mono">Scroll to assemble</span>
+    <div class="bar"><span></span></div>
+  </div>
+</section>
+
+<section class="scene alt" id="pumps" style="--len:320svh" aria-label="A centrifugal pump set assembling from its real parts">
+  <div class="pin">
+    <canvas aria-hidden="true"></canvas>
+    <div class="copy">
+      <p class="eyebrow">02 · Pumps & electromechanical</p>
+      <h2>Pump sets, aligned and bolted down.</h2>
+      <p class="lede">Booster, transfer and chilled-water pumps: baseplate, impeller, motor, coupling and casing, installed level and maintained before they fail.</p>
+      <ol class="steps-list">
+        <li><b>01</b>Baseplate</li><li><b>02</b>Impeller & shaft</li><li><b>03</b>Motor</li><li><b>04</b>Coupling guard & casing</li><li><b>05</b>Bolted & aligned</li>
+      </ol>
+    </div>
+    <div class="tag"></div>
+    <span class="count mono">Scroll to assemble</span>
+    <div class="bar"><span></span></div>
+  </div>
+</section>
+
+<section class="scene" id="electrical" style="--len:320svh" aria-label="An electrical distribution board filling with breakers">
+  <div class="pin">
+    <canvas aria-hidden="true"></canvas>
+    <div class="copy">
+      <p class="eyebrow">03 · Electrical & house wiring</p>
+      <h2>Boards wired the way inspectors like.</h2>
+      <p class="lede">Main breakers, busbars, labelled MCB rows, contactors and earthing. Repairs and maintenance on fittings, fixtures and distribution boards.</p>
+      <ol class="steps-list">
+        <li><b>01</b>Enclosure</li><li><b>02</b>Main breaker & busbar</li><li><b>03</b>Breaker rows</li><li><b>04</b>Contactors & meter</li><li><b>05</b>Earth bar & glands</li>
+      </ol>
+    </div>
+    <div class="tag"></div>
+    <span class="count mono">Scroll to assemble</span>
+    <div class="bar"><span></span></div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div class="fact"><b>11<small>trades</small></b><span>Licensed activities under one licence</span></div>
+    <div class="fact"><b>1</b><span>Point of contact from survey to handover</span></div>
+    <div class="fact"><b>DET<small>Dubai</small></b><span>Licensed by the Department of Economy and Tourism</span></div>
+    <div class="fact"><b>LLC</b><span>Registered limited liability company</span></div>
+  </div>
+</div>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Services</p>
+      <h2>Cooling first. Everything around it, too.</h2>
+      <p>Every service below is an activity on our Dubai trade licence. Most jobs touch more than one of them, which is why it helps to have one team on site.</p>
+    </div>
+    <div class="grid">
+      <article class="card lead">
+        <span class="temp" aria-hidden="true">48°</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/><path d="m9 3 3 3 3-3M9 21l3-3 3 3M3 9l3 3-3 3M21 9l-3 3 3 3"/></svg></div>
+        <p class="lic">Core service</p>
+        <h3>Air-conditioning, ventilation & air filtration</h3>
+        <p>Installation and maintenance of split, ducted and packaged systems, fresh-air and exhaust ventilation, and filtration. Built for summers that pass 45°C and dust that clogs coils within weeks.</p>
+        <div class="chips"><span>Split & ducted AC</span><span>Packaged units</span><span>Ventilation & exhaust</span><span>Filter replacement</span><span>Coil cleaning</span><span>Gas top-up & leak repair</span></div>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></div>
+        <h3>Electromechanical equipment</h3>
+        <p>Installing and maintaining pumps, motors, fans and plant-room equipment.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></div>
+        <h3>Electrical fittings & fixtures</h3>
+        <p>Repair and maintenance of sockets, switches, lighting, isolators and DBs.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7c3.5 4.2 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.5-6.8 6-11Z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></div>
+        <h3>Plumbing & sanitary</h3>
+        <p>Water supply, drainage, sanitary ware and AC condensate lines.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 7l2-3h14l2 3M6 7v13M18 7v13M10 11h4"/></svg></div>
+        <h3>False ceiling & partitions</h3>
+        <p>Gypsum ceilings, access panels for AC units, and light partitions.</p>
+      </article>
+      <article class="card wide">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="6" rx="1.5"/><path d="M17 6h3v5h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/></svg></div>
+        <h3>Painting, plaster, tiling & wallpaper</h3>
+        <p>Painting contracting, plaster works, floor and wall tiling and wallpaper fixing, so the wall you opened for a pipe or a duct is closed up properly.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
+        <h3>Carpentry & wood flooring</h3>
+        <p>Doors, joinery and timber flooring supply and fixing.</p>
+      </article>
+      <article class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Building cleaning</h3>
+        <p>Post-works and routine cleaning for villas, flats and offices.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band process" id="process">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">How a job runs</p>
+      <h2>Four steps, the same people throughout.</h2>
+      <p>Whether it is a single split unit or a full fit-out, the order is the same. You get a written scope before any work starts.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Site survey</h3><p>We visit, measure the space, check the existing system and note the power, drainage and access.</p></div>
+      <div class="step"><h3>Written quote</h3><p>A clear scope with equipment, materials and timeline, sent to you on WhatsApp or email.</p></div>
+      <div class="step"><h3>Install & test</h3><p>Installation by our technicians, followed by pressure, airflow and electrical checks before handover.</p></div>
+      <div class="step"><h3>Maintain</h3><p>Scheduled servicing: filters, coils, drains and gas pressure, so the unit keeps its cooling capacity.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sizing">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">AC sizing estimate</p>
+      <h2>How many tons does your room need?</h2>
+      <p>A rough first answer before we visit. In the UAE, air-conditioning is sized in tons of refrigeration (TR), where 1 TR equals 12,000 BTU per hour.</p>
+    </div>
+    <div class="calc">
+      <div class="calc-box">
+        <div class="field">
+          <label for="area">Room area</label>
+          <div class="row">
+            <input type="range" id="area" min="40" max="1500" step="10" value="220" aria-label="Room area">
+            <input type="number" id="areaNum" class="num" min="40" max="1500" value="220" aria-label="Room area value">
+            <div class="seg" role="group" aria-label="Unit">
+              <button type="button" id="uFt" aria-pressed="true">sq ft</button><button type="button" id="uM" aria-pressed="false">m²</button>
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <span class="lbl" id="roomLbl">Room type</span>
+          <div class="seg" role="group" aria-labelledby="roomLbl" id="room">
+            <button type="button" data-f="1" aria-pressed="true">Bedroom</button><button type="button" data-f="1.1" aria-pressed="false">Living / majlis</button><button type="button" data-f="1.15" aria-pressed="false">Office</button><button type="button" data-f="1.3" aria-pressed="false">Kitchen</button>
+          </div>
+        </div>
+        <div class="field">
+          <span class="lbl" id="sunLbl">Sun exposure</span>
+          <div class="seg" role="group" aria-labelledby="sunLbl" id="sun">
+            <button type="button" data-f="0.95" aria-pressed="false">Shaded</button><button type="button" data-f="1" aria-pressed="true">Normal</button><button type="button" data-f="1.15" aria-pressed="false">West-facing / top floor</button>
+          </div>
+        </div>
+        <p class="small">Based on the common Gulf rule of thumb of roughly 90 to 120 BTU/h per square foot, adjusted for room use and sun.</p>
+      </div>
+      <div class="result" aria-live="polite">
+        <p class="eyebrow">Suggested unit size</p>
+        <p class="big" id="tr">2.0<small>TR</small></p>
+        <dl>
+          <dt>Load</dt><dd id="btu">20,000 – 26,500 BTU/h</dd>
+          <dt>Typical</dt><dd id="units">One 2 TR split unit</dd>
+        </dl>
+        <p class="note">An estimate only. Ceiling height, glazing, occupancy and insulation change the real load, so we confirm it on the site survey before quoting.</p>
+        <a class="btn btn-primary" id="calcWa" href="https://wa.me/971501199301" target="_blank" rel="noopener">Send this to Silver Marvex</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact" style="background:var(--paper)">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 style="margin-top:14px">Tell us what needs fixing.</h2>
+      <p class="lede">Fill in the form and it opens WhatsApp with your request written out, ready to send. Prefer to call? The number is below.</p>
+      <div class="lines">
+        <div class="line"><span class="k">Mobile</span><span class="v" id="phone">+971 50 119 9301</span><button class="copybtn" type="button" data-copy="+971501199301">Copy</button></div>
+        <div class="line"><span class="k">Office</span><span class="v">Office A-037, Hor Al Anz, Dubai, UAE</span></div>
+        <div class="line"><span class="k">Licence</span><span class="v">DET Dubai No. 1670834</span></div>
+      </div>
+    </div>
+    <form class="quote" id="quote" novalidate>
+      <label>Your name<input id="qName" name="name" autocomplete="name" placeholder="e.g. Ahmed"></label>
+      <label>Area in Dubai<input id="qArea" name="area" placeholder="e.g. Al Qusais"></label>
+      <label class="full">Service
+        <select id="qService" name="service">
+          <option>AC installation</option><option>AC maintenance / repair</option><option>Ventilation & air filtration</option><option>Electromechanical equipment</option><option>Electrical repair</option><option>Plumbing & sanitary</option><option>False ceiling & partitions</option><option>Painting / plaster / tiling / wallpaper</option><option>Carpentry & wood flooring</option><option>Building cleaning</option>
+        </select>
+      </label>
+      <label class="full">What's going on?<textarea id="qMsg" name="message" placeholder="e.g. Living room AC is blowing warm air since yesterday."></textarea></label>
+      <a class="btn btn-primary full" id="qSend" href="https://wa.me/971501199301" target="_blank" rel="noopener">Open in WhatsApp</a>
+      <p class="small full">Nothing is sent until you press send in WhatsApp.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-full.webp" alt="Silver Marvex Technical Services L.L.C, سلفر مارفيكس للخدمات الفنية ذ.م.م" width="900" height="381" loading="lazy">
+    <div class="meta"><b>Silver Marvex Technical Services L.L.C</b><span>Office A-037, Hor Al Anz, Dubai, United Arab Emirates</span><span>+971 50 119 9301</span></div>
+    <div class="lic">DET licence 1670834<br>© 2026 Silver Marvex</div>
+  </div>
+</footer>
+</main>
+
+<script>
+/* ---------- page UI (no 3D) ---------- */
+(() => {
+  const nav = document.getElementById('nav');
+  
+
+  const WA = 'https://wa.me/971501199301';
+  const enc = s => encodeURIComponent(s);
+
+  // copy buttons
+  document.querySelectorAll('.copybtn').forEach(b => b.addEventListener('click', () => {
+    const t = b.dataset.copy;
+    const done = () => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 1600); };
+    try { navigator.clipboard.writeText(t).then(done, () => sel()); } catch (e) { sel(); }
+    function sel(){ const r = document.createRange(); r.selectNodeContents(document.getElementById('phone')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected'; }
+  }));
+
+  // quote form -> WhatsApp link
+  const q = id => document.getElementById(id);
+  const upd = () => {
+    const lines = ['Hello Silver Marvex,'];
+    lines.push(`Service: ${q('qService').value}`);
+    if (q('qArea').value.trim()) lines.push(`Location: ${q('qArea').value.trim()}`);
+    if (q('qMsg').value.trim()) lines.push(q('qMsg').value.trim());
+    if (q('qName').value.trim()) lines.push(`Name: ${q('qName').value.trim()}`);
+    q('qSend').href = `${WA}?text=${enc(lines.join('\n'))}`;
+  };
+  ['qName','qArea','qService','qMsg'].forEach(id => q(id).addEventListener('input', upd));
+  q('quote').addEventListener('submit', e => e.preventDefault());
+  upd();
+
+  // AC sizing estimator
+  let metric = false, roomF = 1, sunF = 1;
+  const area = q('area'), areaNum = q('areaNum');
+  const sizes = [1, 1.5, 2, 2.5, 3, 4, 5];
+  const fmt = n => Math.round(n / 100) * 100;
+  function seg(groupId, cb){
+    q(groupId).querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      q(groupId).querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+      cb(parseFloat(b.dataset.f)); calc();
+    }));
+  }
+  seg('room', f => roomF = f); seg('sun', f => sunF = f);
+  function setUnit(m){
+    if (m === metric) return;
+    const v = parseFloat(areaNum.value) || 0;
+    metric = m;
+    q('uFt').setAttribute('aria-pressed', !m); q('uM').setAttribute('aria-pressed', m);
+    area.min = m ? 4 : 40; area.max = m ? 140 : 1500; area.step = m ? 1 : 10;
+    areaNum.min = area.min; areaNum.max = area.max;
+    const nv = m ? Math.round(v / 10.764) : Math.round(v * 10.764 / 10) * 10;
+    area.value = areaNum.value = nv; calc();
+  }
+  q('uFt').addEventListener('click', () => setUnit(false));
+  q('uM').addEventListener('click', () => setUnit(true));
+  area.addEventListener('input', () => { areaNum.value = area.value; calc(); });
+  areaNum.addEventListener('input', () => { area.value = areaNum.value; calc(); });
+  function calc(){
+    const a = Math.max(0, parseFloat(areaNum.value) || 0);
+    const sqft = metric ? a * 10.764 : a;
+    const f = roomF * sunF;
+    const lo = sqft * 90 * f, hi = sqft * 120 * f;
+    const tr = ((lo + hi) / 2) / 12000;
+    q('tr').innerHTML = `${tr.toFixed(1)}<small>TR</small>`;
+    q('btu').textContent = `${fmt(lo).toLocaleString('en')} – ${fmt(hi).toLocaleString('en')} BTU/h`;
+    let txt;
+    if (tr <= 0.05) txt = 'Enter a room area';
+    else if (tr <= 5) { const s = sizes.find(x => x >= tr - 0.15) || 5; txt = `One ${s} TR split unit`; }
+    else { const n = Math.ceil(tr / 5); const each = sizes.find(x => x >= tr / n - 0.15) || 5; txt = `${n} units of about ${each} TR, or a ducted system`; }
+    q('units').textContent = txt;
+    const msg = `Hello Silver Marvex, I'd like a quote. Room: ${a} ${metric ? 'm²' : 'sq ft'}, estimate ${tr.toFixed(1)} TR (${txt}).`;
+    q('calcWa').href = `${WA}?text=${enc(msg)}`;
+  }
+  calc();
+})();
+
+</script>
+
+<script>
+(() => {
+  const f = document.getElementById('top-bar');
+  const on = () => f.classList.toggle('scrolled', scrollY > 60);
+  addEventListener('scroll', on, { passive: true }); on();
+  addEventListener('hashchange', () => { if (location.hash === '#light' || (location.hash === '#night')) location.reload(); });
+})();
+</script>
+<script>
+/* ---------- photographed-part assembly scenes (canvas 2D) ---------- */
+(() => {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const small = matchMedia('(max-width: 820px)').matches;
+  const clamp = v => Math.min(1, Math.max(0, v));
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const easeOut = t => 1 - Math.pow(1 - t, 3);
+  const L = {"hvac": {"w": 1536, "h": 1024, "layers": {"chassis": [89, 57, 1367, 895], "base": [91, 611, 1359, 337], "coil": [90, 175, 410, 680], "frame": [493, 153, 956, 701], "doorL": [577, 254, 406, 558], "doorR": [1053, 210, 212, 484], "panR": [1261, 187, 160, 457], "top": [92, 61, 1357, 244], "fanL": [306, 95, 481, 143], "fanR": [766, 57, 453, 137]}}, "pump": {"w": 1536, "h": 1024, "layers": {"motor": [89, 136, 606, 519], "guard": [584, 286, 357, 389], "casing": [828, 97, 575, 711], "base": [67, 566, 1404, 404]}}, "elec": {"w": 1536, "h": 1024, "layers": {"main": [674, 40, 167, 259], "busbar": [570, 292, 391, 43], "row1": [592, 332, 337, 103], "row2": [592, 448, 337, 111], "row3": [592, 568, 337, 109], "ctrl": [592, 686, 337, 165], "earth": [624, 856, 251, 85], "box": [476, 14, 575, 988]}}};
+  const SM = {
+"part0": [
+32,
+37,
+216,
+461
+],
+"part1": [
+172,
+93,
+184,
+384
+],
+"part2": [
+311,
+170,
+149,
+285
+],
+"part3": [
+435,
+198,
+126,
+232
+],
+"part4": [
+781,
+147,
+131,
+130
+],
+"part5": [
+908,
+171,
+128,
+133
+],
+"part6": [
+1133,
+65,
+377,
+380
+],
+"part7": [
+539,
+246,
+114,
+209
+],
+"part8": [
+640,
+294,
+97,
+174
+],
+"part9": [
+771,
+309,
+132,
+130
+],
+"part10": [
+928,
+308,
+130,
+135
+],
+"part11": [
+51,
+545,
+156,
+131
+],
+"part12": [
+223,
+539,
+155,
+132
+],
+"part13": [
+442,
+558,
+133,
+114
+],
+"part14": [
+603,
+558,
+132,
+114
+],
+"part15": [
+743,
+452,
+407,
+441
+],
+"part16": [
+1232,
+459,
+187,
+271
+],
+"part17": [
+44,
+693,
+159,
+137
+],
+"part18": [
+218,
+686,
+158,
+137
+],
+"part19": [
+402,
+750,
+137,
+141
+],
+"part20": [
+556,
+750,
+139,
+142
+],
+"part21": [
+1103,
+745,
+361,
+234
+]
+};
+  const cache = {};
+  const img = src => cache[src] || (cache[src] = Object.assign(new Image(), { src, decoding: 'async' }));
+
+  // helpers to build part lists from the cut layers
+  const lay = (scene, key, from, rot, win, label, extra = {}) => {
+    const [x, y, w, h] = L[scene].layers[key];
+    return { src: `assets/${scene}-${key}.webp`, x, y, w, h, from, rot, win, label, ...extra };
+  };
+  // a loose fastener that flies to (tx,ty) in image px, sized s px wide, spinning in
+  const fast = (n, tx, ty, s, from, win, spin = 4) => {
+    const [, , w, h] = SM['part' + n];
+    const k = s / w;
+    return { src: `assets/part${n}.webp`, x: tx - w * k / 2, y: ty - h * k / 2, w: w * k, h: h * k, from, rot: 0, spin, win, fadeAt: true };
+  };
+
+  const scenes = {
+    hvac: {
+      view: [40, 10, 1460, 990], final: 'assets/hvac-final.webp', finalAt: .95,
+      parts: [
+        lay('hvac', 'chassis', [0, 300], -3, [0, .24], 'Chassis, compressors & copper'),
+        lay('hvac', 'base', [-60, 380], -4, [.06, .26], 'Galvanised base rails'),
+        lay('hvac', 'coil', [-640, 40], -12, [.24, .44], 'Condenser coil'),
+        lay('hvac', 'frame', [160, 420], 5, [.36, .54], 'Front frame'),
+        lay('hvac', 'doorL', [-200, 560], -14, [.46, .64], 'Compressor access door'),
+        lay('hvac', 'doorR', [420, 520], 12, [.5, .67], 'Service door'),
+        lay('hvac', 'panR', [640, 300], 16, [.53, .7], 'Side panel'),
+        lay('hvac', 'top', [0, -480], -5, [.6, .78], 'Top cover'),
+        lay('hvac', 'fanL', [-300, -600], -18, [.68, .86], 'Condenser fan & guard'),
+        lay('hvac', 'fanR', [340, -640], 16, [.72, .88], 'Condenser fan & guard'),
+        ...[[468, 300], [510, 330], [510, 535], [990, 410], [990, 665], [1415, 375], [1412, 595], [103, 198], [1240, 640], [578, 812]].map((p, i) =>
+          fast([4, 5, 9, 10][i % 4], p[0], p[1], 34, [Math.cos(i * 2.1) * 520, -300 - (i % 3) * 120], [.84 + (i % 5) * .012, .95 + (i % 5) * .008], 6)),
+      ],
+    },
+    pumps: {
+      view: [40, 70, 1460, 930], final: 'assets/pump-final.webp', finalAt: .95,
+      parts: [
+        lay('pump', 'base', [0, 320], 3, [0, .22], 'Fabricated baseplate'),
+        fast(6, 1290, 500, 190, [-760, -380], [.18, .4], 1.5),
+        fast(15, 960, 450, 300, [-520, 420], [.22, .42], .3),
+        lay('pump', 'motor', [-700, -160], -8, [.34, .56], 'TEFC electric motor'),
+        lay('pump', 'guard', [0, -560], 10, [.5, .66], 'Coupling guard'),
+        lay('pump', 'casing', [660, -220], 12, [.56, .76], 'Volute casing'),
+        ...[[230, 545], [450, 580], [610, 625], [770, 645], [965, 705], [1095, 742], [1140, 748], [1345, 680]].map((p, i) =>
+          fast([0, 1, 2, 3, 7, 8][i % 6], p[0], p[1], 26, [Math.sin(i * 1.7) * 480, -360 - (i % 3) * 90], [.8 + (i % 4) * .02, .93 + (i % 4) * .01], 3)),
+        ...[[236, 556], [612, 634], [968, 714], [1348, 690]].map((p, i) => fast([11, 12, 13, 14][i], p[0], p[1], 30, [Math.cos(i * 2.5) * 420, 380], [.78 + i * .02, .92 + i * .01], 2)),
+      ],
+      labels: { 1: 'Bronze impeller', 2: 'Stainless shaft' },
+    },
+    electrical: {
+      view: [430, 0, 680, 1024], final: 'assets/elec-final.webp', finalAt: .95,
+      parts: [
+        lay('elec', 'box', [0, 260], 0, [0, .2], 'Steel enclosure & mounting plate'),
+        lay('elec', 'main', [-560, -240], -10, [.18, .38], 'Main MCCB'),
+        lay('elec', 'busbar', [600, -40], 6, [.28, .44], 'Copper busbar'),
+        lay('elec', 'row1', [-640, 30], -7, [.38, .54], 'MCB row'),
+        lay('elec', 'row2', [660, 60], 7, [.44, .6], 'MCB row'),
+        lay('elec', 'row3', [-640, 90], -6, [.5, .66], 'MCB row'),
+        lay('elec', 'ctrl', [600, 180], 8, [.58, .76], 'Contactors & energy meter'),
+        lay('elec', 'earth', [0, 380], 0, [.68, .84], 'Earth bar'),
+        ...[[600, 935], [655, 935], [710, 940], [770, 940], [828, 938], [884, 935], [940, 932]].map((p, i) =>
+          fast(16, p[0], p[1], 36, [(i - 3) * 160, 420], [.82 + i * .015, .94 + i * .006], .5)),
+        ...[[548, 46], [1022, 46], [548, 916], [1022, 916]].map((p, i) => fast([4, 5, 9, 10][i], p[0], p[1], 26, [i % 2 ? 420 : -420, i < 2 ? -260 : 260], [.86 + i * .02, .96 + i * .008], 6)),
+      ],
+    },
+  };
+
+  for (const [id, cfg] of Object.entries(scenes)) {
+    const sec = document.getElementById(id);
+    const canvas = sec.querySelector('canvas');
+    const ctx = canvas.getContext('2d');
+    const tag = sec.querySelector('.tag');
+    const bar = sec.querySelector('.bar span');
+    const count = sec.querySelector('.count');
+    const steps = [...sec.querySelectorAll('.steps-list li')];
+    let finalImg = null, loaded = false;
+    cfg.parts.forEach((p, i) => { p.phase = i * 1.37; if (cfg.labels && cfg.labels[i]) p.label = cfg.labels[i]; });
+    function load() {
+      if (loaded) return; loaded = true;
+      finalImg = img(cfg.final);
+      cfg.parts.forEach(p => { p.im = img(p.src); p.im.decode && p.im.decode().then(kick).catch(() => {}); });
+      finalImg.decode && finalImg.decode().then(kick).catch(() => {});
+    }
+    let target = reduced ? 1 : 0, prog = target, visible = false, raf = 0, last = 0, t = 0, W = 0, H = 0, dpr = 1;
+
+    function size() {
+      dpr = Math.min(devicePixelRatio || 1, small ? 1.5 : 2);
+      W = canvas.clientWidth; H = canvas.clientHeight;
+      canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+      kick();
+    }
+    function measure() {
+      if (reduced) return;
+      const r = sec.getBoundingClientRect();
+      target = clamp(-r.top / Math.max(1, sec.offsetHeight - innerHeight));
+      kick();
+    }
+    function kick() { if (!raf && visible) raf = requestAnimationFrame(draw); }
+
+    function draw(now) {
+      raf = 0;
+      const dt = last ? Math.min(.05, (now - last) / 1000) : .016; last = now; t += dt;
+      prog = reduced ? 1 : prog + (target - prog) * (1 - Math.exp(-dt * 7));
+      if (Math.abs(prog - target) < 1e-4) prog = target;
+      const a = clamp((prog - .06) / .86);
+
+      // fit the view rect into the drawing area (right of the copy on desktop, top on phones)
+      const [vx, vy, vw, vh] = cfg.view;
+      let ax, ay, aw, ah;
+      if (W > 820) { ax = W * .4; ay = Math.max(H * .14, 110); aw = W * .58; ah = H * .92 - ay; } // clear of the top bar
+      else { ax = W * .03; ay = Math.max(H * .1, 76); aw = W * .94; ah = H * .66 - ay; }
+      const zoom = (W > 820 ? .72 : .6) + (W > 820 ? .28 : .4) * ease(clamp(a / .9));
+      const s = Math.min(aw / vw, ah / vh) * zoom;
+      const ox = ax + aw / 2 - (vx + vw / 2) * s, oy = ay + ah / 2 - (vy + vh / 2) * s;
+
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      // floor shadow ellipse that firms up as the product completes
+      ctx.save();
+      const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+      const dk = document.documentElement.classList.contains('night');
+      g.addColorStop(0, dk ? `rgba(0,0,0,${.35 + .2 * a})` : `rgba(13,23,38,${.10 + .08 * a})`); g.addColorStop(1, dk ? 'rgba(0,0,0,0)' : 'rgba(13,23,38,0)');
+      ctx.translate(ox + (vx + vw / 2) * s, oy + (vy + vh * .93) * s); ctx.scale(vw * s * .5, vh * s * .07);
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, 1, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      let tagPart = null, tagW = 0;
+      for (const p of cfg.parts) {
+        if (!p.im || !p.im.complete || !p.im.naturalWidth) continue;
+        const k = ease(clamp((a - p.win[0]) / (p.win[1] - p.win[0])));
+        const free = 1 - k;
+        let alpha = 1;
+        if (p.fadeAt) alpha = 1 - clamp((k - .85) / .15); // fasteners hand over to the photo's own screws
+        if (alpha <= 0.01) continue;
+        const bob = reduced ? 0 : Math.sin(t * 1.1 + p.phase) * 10 * free;
+        // keep the exploded view compact and away from the copy column on the left
+        const fx = Math.max(-260, Math.min(320, p.from[0] * .62 * (p.from[0] < 0 && W > 820 ? .55 : 1))), fy = p.from[1] * .62;
+        const cx = (p.x + p.w / 2 + fx * free) * s + ox;
+        let cy = (p.y + p.h / 2 + fy * free + bob - Math.sin(k * Math.PI) * 30) * s + oy;
+        cy = Math.max(cy, ay * .85 + p.h * s * (1 + .12 * free) * .5 * free); // flying parts stay below the top bar
+        const rot = (p.rot * free + (reduced ? 0 : Math.sin(t * .7 + p.phase) * 1.5 * free)) * Math.PI / 180 + (p.spin ? p.spin * Math.PI * 2 * free : 0);
+        const sc = 1 + .12 * free;
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(sc, sc);
+        if (!small && free > .04 && !p.fadeAt) { ctx.shadowColor = dk ? `rgba(0,0,0,${.5 * free})` : `rgba(13,23,38,${.22 * free})`; ctx.shadowBlur = 26 * free; ctx.shadowOffsetY = 22 * free; }
+        ctx.drawImage(p.im, -p.w * s / 2, -p.h * s / 2, p.w * s, p.h * s);
+        ctx.restore();
+        if (p.label && k > .04 && k < .94) { const w = Math.sin(k * Math.PI); if (w > tagW) { tagW = w; tagPart = { p, cx, cy: cy - p.h * s * sc / 2 }; } }
+      }
+      // crossfade to the untouched photograph once everything is home
+      const fa = reduced ? 1 : clamp((a - cfg.finalAt) / (1 - cfg.finalAt));
+      if (fa > 0 && finalImg && finalImg.complete) {
+        ctx.globalAlpha = fa;
+        ctx.drawImage(finalImg, ox, oy, 1536 * s, 1024 * s);
+        ctx.globalAlpha = 1;
+      }
+      if (tagPart && !reduced) {
+        tag.textContent = tagPart.p.label;
+        tag.style.left = tagPart.cx + 'px'; tag.style.top = Math.max(70, tagPart.cy) + 'px';
+        tag.classList.toggle('on', tagW > .3);
+      } else tag.classList.remove('on');
+
+      const st = Math.min(steps.length - 1, Math.floor(a * steps.length * .999 + (a > .97 ? 1 : 0)));
+      steps.forEach((li, i) => { li.classList.toggle('on', i === st); li.classList.toggle('done', i < st || a >= 1); });
+      bar.style.transform = `scaleX(${prog})`;
+      count.textContent = a >= 1 ? 'Assembled' : prog < .05 ? 'Scroll to assemble' : `${Math.round(a * 100)}% assembled`;
+      if (!reduced && visible) raf = requestAnimationFrame(draw);
+    }
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; last = 0; if (visible) { measure(); kick(); } }, { rootMargin: '200px' }).observe(sec);
+    addEventListener('scroll', measure, { passive: true });
+    addEventListener('resize', size);
+    // start downloading a scene's photos about a screen and a half before it arrives
+    new IntersectionObserver(([e]) => { if (e.isIntersecting) load(); }, { rootMargin: '150% 0px' }).observe(sec);
+    size(); measure();
+  }
+})();
+</script>
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
+<script type="module">
+/* ---------- hero ribbon (WebGL) ---------- */
+import * as THREE from 'three';
+const hero = document.getElementById('hero');
+const canvas = document.getElementById('ribbon');
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const small = matchMedia('(max-width: 820px)').matches;
+
+const CARDS = [
+  { n: '01', t: 'Air-conditioning', y: 'HVAC', src: 'assets/card-hvac-full.jpg', bg: '#dfe9f7', nb: '#b8853c', go: '#hvac' },
+  { n: '02', t: 'Electrical boards', y: 'DB / MCC', src: 'assets/card-elec.jpg', bg: '#e9e6f4', nb: '#7fc59a', go: '#electrical' },
+  { n: '03', t: 'House wiring', y: 'Fittings', src: 'assets/card-wiring.jpg', bg: '#f6e3e1', nb: '#c9566f', go: '#electrical' },
+  { n: '04', t: 'Plumbing', y: 'Sanitary', src: 'assets/card-plumbing.jpg', bg: '#e2eef0', nb: '#2f52b8', go: '#services' },
+  { n: '05', t: 'Pumps', y: 'Electromech.', src: 'assets/card-pump.jpg', bg: '#f3eedf', nb: '#6b2a37', go: '#pumps' },
+  { n: '06', t: 'Split AC service', y: 'Maintenance', src: 'assets/card-split.jpg', bg: '#e4ecf6', nb: '#2e6e6a', go: '#services' },
+  { n: '07', t: 'Ventilation', y: 'Air filtration', src: 'assets/card-vent.jpg', bg: '#e8ebef', nb: '#b5492f', go: '#services' },
+  { n: '08', t: 'Compressors', y: 'Refrigerant', src: 'assets/card-hvac-in.jpg', bg: '#f0e6e6', nb: '#5a4f8a', go: '#hvac' },
+];
+
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
+catch (e) { hero.classList.add('no-webgl'); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.6 : 2));
+renderer.setClearColor(0, 0);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(32, 1, .1, 100);
+camera.position.set(0, 0, 11);
+
+const CW = 2.6, LABEL = .26, CH = CW + LABEL, GAP = .18, STEP = CW + GAP, N = CARDS.length, TOTAL = STEP * N;
+
+function cardTexture(card, done) {
+  const c = document.createElement('canvas');
+  const S = 1024, LH = Math.round(S * LABEL / CW);
+  c.width = S; c.height = S + LH;
+  const g = c.getContext('2d');
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
+  let cut = null;
+  const paint = (im) => {
+    g.clearRect(0, 0, c.width, c.height);
+    const night = document.documentElement.classList.contains('night');
+    g.fillStyle = night ? '#eef2f8' : '#0d1726';
+    g.font = `500 ${Math.round(LH * .36)}px "Geist Mono", ui-monospace, monospace`;
+    g.textBaseline = 'middle';
+    const left = `(${card.n})  ${card.t.toUpperCase()}`, right = card.y.toUpperCase();
+    g.fillText(left, 6, LH * .5);
+    // only draw the category on the right when it clearly fits beside the title
+    if (g.measureText(left).width + g.measureText(right).width + 80 < S) {
+      g.textAlign = 'right'; g.fillStyle = night ? '#8d9ab0' : '#5a6a7f';
+      g.fillText(right, S - 6, LH * .5); g.textAlign = 'left';
+    }
+    g.fillStyle = night ? card.nb : card.bg;
+    g.fillRect(0, LH, S, S);
+    if (im) {
+      // multiply the studio photo onto the coloured backdrop so the white sweep takes the card colour
+      const k = Math.min(S * .9 / im.width, S * .9 / im.height);
+      const w = im.width * k, h = im.height * k;
+      const dx = (S - w) / 2, dy = LH + (S - h) / 2 + S * .02;
+      g.globalCompositeOperation = 'multiply';
+      g.drawImage(im, dx, dy, w, h);           // keeps the studio's soft floor shadow, tinted by the card colour
+      g.globalCompositeOperation = 'source-over';
+      if (night && cut) g.drawImage(cut, dx, dy, w, h); // the product itself, untinted
+    }
+    tex.needsUpdate = true;
+  };
+  const im = new Image(); im.src = card.src;
+  const night = document.documentElement.classList.contains('night');
+  const ci = night ? new Image() : null; if (ci) ci.src = card.src.replace('.jpg', '-cut.webp');
+  Promise.all([im.decode(), ci ? ci.decode().then(() => { cut = ci; }).catch(() => {}) : 0, document.fonts ? document.fonts.ready : 0]).then(() => { paint(im); renderer.initTexture(tex); done && done(); }).catch(() => {});
+  return tex;
+}
+
+const uniforms = { uTime: { value: 0 }, uVel: { value: 0 }, uAspect: { value: 1 }, uBend: { value: .075 } };
+const vert = `
+  uniform float uTime; uniform float uVel; uniform float uBend;
+  varying vec2 vUv; varying float vEdge; varying float vX; varying float vNdc;
+  void main(){
+    vUv = uv;
+    vec4 wp = modelMatrix * vec4(position, 1.0);
+    float x = wp.x;
+    float ax = abs(x);
+    float edge = smoothstep(2.6, 8.5, ax);
+    // bend the ribbon away from the camera at the sides, and make the ends wave
+    // the curve is softened on wide screens so the ribbon always runs past both edges
+    wp.z -= uBend * x * x + edge * 1.2 * (uBend / 0.075);
+    float wave = sin(x * 0.55 + uTime * 0.5) * 0.55 * edge;
+    wp.y += wave + wp.y * edge * 0.12 * sin(x * 0.9 + uTime * 0.35);
+    wp.x -= sign(x) * edge * 0.6;
+    vEdge = clamp(edge + abs(uVel) * 0.02, 0.0, 1.0);
+    vX = x;
+    gl_Position = projectionMatrix * viewMatrix * wp;
+    vNdc = gl_Position.x / gl_Position.w;
+  }`;
+const frag = `
+  uniform sampler2D uMap; uniform float uVel; uniform float uLabel;
+  varying vec2 vUv; varying float vEdge; varying float vX; varying float vNdc;
+  void main(){
+    // colour fringing on the photo only, never on the label text above it
+    float sh = vUv.y > uLabel ? 0.0 : (0.001 + 0.0025 * vEdge) * step(0.01, vEdge) + min(abs(uVel) * 0.0002, 0.0018);
+    vec4 c = texture2D(uMap, vUv);
+    float r = texture2D(uMap, vUv + vec2(sh, 0.0)).r;
+    float b = texture2D(uMap, vUv - vec2(sh, 0.0)).b;
+    vec3 col = vec3(r, c.g, b);
+    float fade = 1.0 - smoothstep(1.04, 1.2, abs(vNdc)); // cards are fully solid the moment they enter
+    gl_FragColor = vec4(col, c.a * fade);
+    #include <colorspace_fragment>
+  }`;
+
+let loaded = 0;
+const TEX = CARDS.map(card => cardTexture(card, () => { if (++loaded === N) reveal(); }));
+const MAXM = N * 3;
+let COUNT = N, TOT = TOTAL;
+const meshes = Array.from({ length: MAXM }, (_, i) => {
+  const card = CARDS[i % N];
+  const geo = new THREE.PlaneGeometry(CW, CH, 64, 12);
+  const mat = new THREE.ShaderMaterial({
+    uniforms: { ...uniforms, uLabel: { value: CW / CH - 0.004 }, uMap: { value: TEX[i % N] } },
+    vertexShader: vert, fragmentShader: frag, transparent: true, depthWrite: false,
+  });
+  const m = new THREE.Mesh(geo, mat);
+  m.frustumCulled = false; // textures go to the GPU up front, so nothing pops in at the edge
+  m.userData = { i, card };
+  scene.add(m);
+  return m;
+});
+
+let offset = 0, vel = 0, dragging = false, lastX = 0, downX = 0, downT = 0, scrollVel = 0, lastScroll = scrollY;
+let W = 0, H = 0, visible = true, hovering = false, ribbonY = 0, baseZ = 11, intro = reduced ? 1 : 0, started = false;
+canvas.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hovering = true; });
+canvas.addEventListener('pointerleave', () => { hovering = false; });
+function resize() {
+  W = hero.clientWidth; H = hero.clientHeight;
+  renderer.setSize(W, H, false);
+  camera.aspect = W / H;
+  // keep roughly 4 cards across on desktop, 1.6 on phones
+  const across = W > 820 ? 4.7 : 1.75;
+  const width = across * STEP;
+  const tn = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  // the ribbon lives between the top menu and the headline block, never under either
+  const top = W > 820 ? 104 : 80;
+  const bottom = (document.querySelector('.hero-bottom')?.offsetHeight || 260) + 44;
+  const room = Math.max(H * .3, H - top - bottom);
+  const zW = (width / 2) / tn / camera.aspect;
+  const zH = CH / ((room / H) * .7 * 2 * tn);
+  camera.position.z = Math.max(zW, zH);
+  camera.position.y = 0;
+  const hv = 2 * camera.position.z * tn;
+  ribbonY = (.5 - (top + room / 2) / H) * hv;
+  baseZ = camera.position.z;
+  // softest bend that still carries the ribbon 35% past the screen edge, then enough cards to reach it
+  const Z0 = baseZ, ca = tn * camera.aspect;
+  const k = Math.min(.075, 1 / (Z0 * Math.pow(2 * 1.35 * ca, 2)));
+  uniforms.uBend.value = k;
+  // sized for the pulled-back camera of the opening sweep, so the ends never show then either
+  const Zi = Z0 * 1.4, c = 1.15 * ca, disc = 1 - 4 * c * c * k * Zi;
+  const xEdge = disc > 0 ? (1 - Math.sqrt(disc)) / (2 * c * k) : Math.sqrt(Zi / k);
+  COUNT = Math.min(MAXM, N * Math.ceil((2 * (xEdge + .6) + 2 * STEP) / STEP / N));
+  TOT = STEP * COUNT;
+  meshes.forEach((m, i) => { m.visible = i < COUNT; });
+  camera.updateProjectionMatrix();
+  render();
+}
+addEventListener('resize', resize);
+
+canvas.addEventListener('pointerdown', e => { dragging = true; lastX = downX = e.clientX; downT = performance.now(); canvas.classList.add('drag'); canvas.setPointerCapture(e.pointerId); });
+canvas.addEventListener('pointermove', e => {
+  if (!dragging) return;
+  const dx = e.clientX - lastX; lastX = e.clientX;
+  const worldPerPx = (2 * camera.position.z * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * camera.aspect) / W;
+  offset += dx * worldPerPx; vel = dx * worldPerPx * 60;
+});
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+canvas.addEventListener('pointerup', e => {
+  dragging = false; canvas.classList.remove('drag');
+  if (Math.abs(e.clientX - downX) < 6 && performance.now() - downT < 400) {
+    const r = canvas.getBoundingClientRect();
+    ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+    ray.setFromCamera(ndc, camera);
+    const hit = ray.intersectObjects(meshes.filter(m => m.visible))[0];
+    if (hit) document.querySelector(hit.object.userData.card.go)?.scrollIntoView({ behavior: 'smooth' });
+  }
+});
+canvas.addEventListener('pointercancel', () => { dragging = false; canvas.classList.remove('drag'); });
+// scrolling either way speeds the ribbon up in its own direction; it never reverses or stalls
+addEventListener('scroll', () => { const d = Math.abs(scrollY - lastScroll); lastScroll = scrollY; if (visible) scrollVel = Math.min(.12, scrollVel + d * 0.0025); }, { passive: true });
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now;
+  if (started && intro < 1) {
+    intro = Math.min(1, intro + dt / 2.2);
+    const e = 1 - Math.pow(1 - intro, 3);
+    camera.position.z = baseZ * (1 + .25 * (1 - e));
+    camera.rotation.y = -.05 * (1 - e);
+  }
+  if (!reduced) {
+    uniforms.uTime.value += dt;
+    if (!dragging) { vel += ((hovering ? -0.3 : -0.45) - vel) * (1 - Math.exp(-dt * 1.6)); offset += vel * dt; }
+    offset -= scrollVel; scrollVel *= Math.exp(-dt * 6);
+  }
+  uniforms.uVel.value = dragging ? vel : vel + 0.45 + scrollVel * 12;
+  render();
+  if (visible) requestAnimationFrame(frame);
+}
+function render() {
+  for (const m of meshes) {
+    if (!m.visible) continue;
+    let x = ((m.userData.i * STEP + offset) % TOT + TOT) % TOT - TOT / 2;
+    m.position.set(x, ribbonY, 0);
+  }
+  renderer.render(scene, camera);
+}
+new IntersectionObserver(([e]) => { const was = visible; visible = e.isIntersecting; if (visible && !was) { last = performance.now(); scrollVel = 0; if (!dragging) vel = Math.min(vel, -0.45); requestAnimationFrame(frame); } }).observe(hero);
+function reveal() {
+  if (started) return;
+  started = true;
+  if (!reduced) { vel = -9; camera.position.z = baseZ * 1.25; camera.rotation.y = -.05; } // sweep in from the right, in depth
+  render();
+  requestAnimationFrame(() => canvas.classList.add('ready'));
+}
+setTimeout(reveal, 6000); // never leave the hero empty on a very slow connection
+resize();
+requestAnimationFrame(frame);
+</script>
