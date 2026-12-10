@@ -467,21 +467,23 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
 }
 @media (prefers-reduced-motion:reduce){.ticker-track{animation:none}.rv{opacity:1;transform:none}}
 
-/* v11: phones get the headline at the top in a glass card, ribbon underneath, Burj rising behind */
-.hero-intro{display:none}
+
+/* v12: phones open on a plain splash (wordmark + Burj Khalifa); the floating ribbon is the second screen */
+.splash{display:none}
 @media (max-width:820px){
-  .hero-intro{display:block;position:absolute;z-index:3;left:14px;right:14px;top:calc(env(safe-area-inset-top,0px) + 96px);padding:18px 18px 16px;border-radius:24px;
-    background:linear-gradient(160deg,rgba(255,252,246,.62),rgba(250,242,228,.38));backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(255,255,255,.55),0 0 0 1px rgba(160,140,110,.14),0 18px 40px rgba(90,70,40,.14)}
-  .brand-word{font:800 34px/1 var(--text);letter-spacing:-.02em;text-transform:uppercase;margin:0 0 10px;
-    background:linear-gradient(180deg,#8d97a6,#3e4654 55%,#9aa3b1);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .brand-word b{font-weight:800;background:linear-gradient(180deg,#e0484e,#a3161d);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero-intro .mono{margin:0 0 8px;font-size:11px}
-  .hero-intro h1{font-size:28px;max-width:none}
-  .hero-intro .ar{margin-top:8px;font-size:14px}
-  .hero-bottom{bottom:calc(env(safe-area-inset-bottom,0px) + 18px)}
-  .hero-bottom .ticker{margin-bottom:4px}
-  .skyline{height:100%;opacity:1}
+  .splash{display:block;position:relative;height:100svh;min-height:560px;overflow:hidden;
+    background:radial-gradient(520px 420px at 50% 62%,#fdf6e8,transparent 70%),linear-gradient(180deg,#f8f2e7,#efe4d1)}
+  .splash-sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .splash-word{position:absolute;z-index:2;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 120px);margin:0;text-align:center;
+    font:800 clamp(44px,13.5vw,64px)/.95 var(--text);letter-spacing:-.03em;text-transform:uppercase;
+    background:linear-gradient(180deg,#a7b0bd,#3b4250 55%,#8d96a4);-webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 2px 0 rgba(255,255,255,.8)) drop-shadow(0 10px 22px rgba(90,70,40,.18))}
+  .splash-word b{display:block;font-weight:800;background:linear-gradient(180deg,#ea5157,#a3161d);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .splash-down{position:absolute;z-index:2;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 96px);width:30px;height:48px;margin-left:-15px;border-radius:999px;
+    box-shadow:inset 0 0 0 1.5px rgba(60,50,40,.35);background:rgba(255,252,246,.4);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .splash-down i{position:absolute;left:50%;top:10px;width:4px;height:9px;margin-left:-2px;border-radius:2px;background:#3b4250;animation:sd 1.8s ease-in-out infinite}
+  @keyframes sd{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(16px)}}
+  .hero .skyline{display:none}
 }
 </style>
 
@@ -496,6 +498,21 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
   </nav>
 </header>
 <main id="top">
+<section class="splash" aria-label="Silver Marvex">
+  <svg class="splash-sky" viewBox="900 0 460 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sp-skyFar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7dcc8"/><stop offset="1" stop-color="#efe6d6"/></linearGradient>
+<linearGradient id="sp-skyBurj" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9cbb2"/><stop offset=".5" stop-color="#e4d8c3"/><stop offset="1" stop-color="#cfbfa4"/></linearGradient>
+<radialGradient id="sp-skySun" cx="0.785" cy=".42" r=".35"><stop offset="0" stop-color="#f6d9a8" stop-opacity=".55"/><stop offset="1" stop-color="#f6d9a8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1440" height="900" fill="url(#sp-skySun)"/>
+<path d="M0.0 778.3h48.2v121.7h-48.2ZM50.8 900V751.2L108.4 733.2V900ZM114.5 900V736.9L150.1 718.9V900ZM152.8 900V654.4L205.5 636.4V900ZM209.3 611.0h61.6v289.0h-61.6ZM276.1 800.2h77.0v99.8h-77.0ZM357.4 815.3h40.3v84.7h-40.3ZM365.4 785.3h24.2v32.0h-24.2ZM406.2 687.9h42.0v212.1h-42.0ZM453.2 900V814.8L511.3 796.8V900ZM514.9 750.2h63.9v149.8h-63.9ZM527.7 720.2h38.4v32.0h-38.4ZM585.5 747.0h53.9v153.0h-53.9ZM647.1 689.4h44.7v210.6h-44.7ZM700.8 749.5h66.1v150.5h-66.1ZM769.9 900V669.0L822.2 651.0V900ZM828.2 669.7h35.7v230.3h-35.7ZM870.5 744.1h72.5v155.9h-72.5ZM949.7 714.2h59.5v185.8h-59.5ZM1018.8 900V688.5L1073.7 670.5V900ZM1081.3 786.0h62.5v114.0h-62.5ZM1093.8 756.0h37.5v32.0h-37.5ZM1148.9 900V806.4L1212.3 788.4V900ZM1215.2 900V836.4L1251.8 818.4V900ZM1256.9 793.1h72.3v106.9h-72.3ZM1291.9 753.1h2.4v40.0h-2.4ZM1335.7 638.0h72.9v262.0h-72.9ZM1412.8 734.7h52.3v165.3h-52.3Z" fill="url(#sp-skyFar)"/>
+<path d="M150 900V570C 210 580, 280 670, 300 810L300 900Z M150 570V540h4V570Z" fill="#e3d7c2"/>
+<path d="M1061.0 830.0h150.0v71.0h-150.0ZM1061.4 770.0h128.0v61.0h-128.0ZM1076.7 714.0h110.0v57.0h-110.0ZM1087.6 662.0h94.0v53.0h-94.0ZM1086.5 612.0h80.0v51.0h-80.0ZM1097.2 564.0h68.0v49.0h-68.0ZM1104.7 518.0h57.0v47.0h-57.0ZM1104.2 474.0h47.0v45.0h-47.0ZM1111.8 432.0h38.0v43.0h-38.0ZM1116.8 392.0h30.0v41.0h-30.0ZM1117.3 356.0h23.0v37.0h-23.0ZM1121.8 322.0h17.0v35.0h-17.0ZM1124.5 292.0h12.0v31.0h-12.0ZM1125 292L1128.8 102L1131.2 102L1135 292Z" fill="url(#sp-skyBurj)"/>
+</svg>
+  <h2 class="splash-word">Silver <b>Marvex</b></h2>
+  <a class="splash-down" href="#hero" aria-label="Scroll down"><i></i></a>
+</section>
 <section class="hero" id="hero" aria-label="Silver Marvex">
   <svg class="skyline" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -515,7 +532,6 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
   <div class="ribbon-fallback" aria-hidden="true">
     <img src="assets/card-hvac-full.jpg" alt=""><img src="assets/card-elec.jpg" alt=""><img src="assets/card-wiring.jpg" alt=""><img src="assets/card-plumbing.jpg" alt=""><img src="assets/card-pump.jpg" alt="">
   </div>
-  <div class="hero-intro"><p class="brand-word" aria-hidden="true">Silver <b>Marvex</b></p></div>
   <div class="hero-bottom">
     <div class="ticker" aria-hidden="true"><div class="ticker-track">
       <span>Air-conditioning</span><span>Ventilation</span><span>Electrical boards</span><span>House wiring</span><span>Plumbing</span><span>Pumps</span><span>False ceiling</span><span>Painting &amp; tiling</span><span>Carpentry</span><span>Building cleaning</span>
@@ -1385,14 +1401,6 @@ resize();
 requestAnimationFrame(frame);
 </script>
 
-<script>
-(function(){
-  var mq=matchMedia('(max-width: 820px)'),copy=document.querySelector('.hero-copy'),intro=document.querySelector('.hero-intro'),bottom=document.querySelector('.hero-bottom');
-  if(!copy||!intro||!bottom)return;
-  function place(){ if(mq.matches){ if(copy.parentNode!==intro) intro.appendChild(copy); } else if(copy.parentNode!==bottom){ bottom.insertBefore(copy,bottom.querySelector('.hero-cta')); } window.dispatchEvent(new Event('resize')); }
-  place(); mq.addEventListener('change',place);
-})();
-</script>
 <nav class="actionbar" aria-label="Quick contact">
   <a href="tel:+971501199301" class="ab-call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>Call</a>
   <a href="https://wa.me/971501199301" target="_blank" rel="noopener" class="ab-wa wa-link"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>WhatsApp us</a>
