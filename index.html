@@ -494,6 +494,23 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
   .splash-word{top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 104px);white-space:nowrap;font-size:clamp(34px,10.4vw,52px);line-height:1}
   .splash-word b{display:inline}
 }
+
+/* v13: real photo at the top of every service box */
+.card{position:relative;overflow:hidden}
+.card .ph{margin:-26px -26px 2px;aspect-ratio:3/2;overflow:hidden;background:#eadfcb}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.05)}
+.card .ph + .ic{margin-top:-46px;margin-left:2px;position:relative;z-index:1;box-shadow:0 0 0 4px #fdf9f2,0 8px 18px rgba(29,95,214,.18)}
+.card.lead .ph{aspect-ratio:16/9;margin:-34px -34px 2px}
+.card.wide .ph{aspect-ratio:21/9}
+.card .temp{display:none}
+@media (max-width:820px){.card.wide .ph,.card.lead .ph{aspect-ratio:3/2}}
+
+/* v13b: wordmark centred on the splash */
+@media (max-width:820px){
+  .splash-word{top:50%;bottom:auto;transform:translateY(-50%);padding:14px 0;
+    filter:drop-shadow(0 2px 0 rgba(255,255,255,.9)) drop-shadow(0 0 18px rgba(253,247,236,.95)) drop-shadow(0 10px 24px rgba(90,70,40,.22))}
+}
 </style>
 
 <script>if (location.hash === '#night') document.documentElement.classList.add('night');</script>
@@ -616,6 +633,7 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
     </div>
     <div class="grid">
       <article class="card lead">
+        <figure class="ph"><img src="assets/svc-ac.webp" alt="Technician servicing a ducted AC unit and a split AC" width="960" height="640" loading="lazy" decoding="async"></figure>
         <span class="temp" aria-hidden="true">48°</span>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/><path d="m9 3 3 3 3-3M9 21l3-3 3 3M3 9l3 3-3 3M21 9l-3 3 3 3"/></svg></div>
         <p class="lic">Core service</p>
@@ -624,36 +642,43 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
         <div class="chips"><span>Split & ducted AC</span><span>Packaged units</span><span>Ventilation & exhaust</span><span>Filter replacement</span><span>Coil cleaning</span><span>Gas top-up & leak repair</span></div>
       </article>
       <article class="card">
+        <figure class="ph"><img src="assets/svc-electromech.webp" alt="Water pumps and pipework in a plant room" width="960" height="640" loading="lazy" decoding="async"></figure>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg></div>
         <h3>Electromechanical equipment</h3>
         <p>Installing and maintaining pumps, motors, fans and plant-room equipment.</p>
       </article>
       <article class="card">
+        <figure class="ph"><img src="assets/svc-electrical.webp" alt="Electrician working on a distribution board" width="960" height="640" loading="lazy" decoding="async"></figure>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></div>
         <h3>Electrical fittings & fixtures</h3>
         <p>Repair and maintenance of sockets, switches, lighting, isolators and DBs.</p>
       </article>
       <article class="card">
+        <figure class="ph"><img src="assets/svc-plumbing.webp" alt="Plumber fitting a pipe under a bathroom sink" width="960" height="640" loading="lazy" decoding="async"></figure>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7c3.5 4.2 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.5-6.8 6-11Z"/><path d="M9 14.5a3 3 0 0 0 3 3"/></svg></div>
         <h3>Plumbing & sanitary</h3>
         <p>Water supply, drainage, sanitary ware and AC condensate lines.</p>
       </article>
       <article class="card">
+        <figure class="ph"><img src="assets/svc-ceiling.webp" alt="Gypsum false ceiling with cove lighting and an open access panel" width="960" height="640" loading="lazy" decoding="async"></figure>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18M3 7l2-3h14l2 3M6 7v13M18 7v13M10 11h4"/></svg></div>
         <h3>False ceiling & partitions</h3>
         <p>Gypsum ceilings, access panels for AC units, and light partitions.</p>
       </article>
       <article class="card wide">
+        <figure class="ph"><img src="assets/svc-painting.webp" alt="Painter rolling a wall beside new floor tiles" width="960" height="640" loading="lazy" decoding="async"></figure>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="6" rx="1.5"/><path d="M17 6h3v5h-8v3"/><rect x="10" y="14" width="4" height="7" rx="1"/></svg></div>
         <h3>Painting, plaster, tiling & wallpaper</h3>
         <p>Painting contracting, plaster works, floor and wall tiling and wallpaper fixing, so the wall you opened for a pipe or a duct is closed up properly.</p>
       </article>
       <article class="card">
+        <figure class="ph"><img src="assets/svc-carpentry.webp" alt="Carpenter fitting wood flooring" width="960" height="640" loading="lazy" decoding="async"></figure>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18M5 20V9l7-5 7 5v11"/><path d="M9 20v-6h6v6"/></svg></div>
         <h3>Carpentry & wood flooring</h3>
         <p>Doors, joinery and timber flooring supply and fixing.</p>
       </article>
       <article class="card">
+        <figure class="ph"><img src="assets/svc-cleaning.webp" alt="Cleaner polishing glass and marble after works" width="960" height="640" loading="lazy" decoding="async"></figure>
         <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div>
         <h3>Building cleaning</h3>
         <p>Post-works and routine cleaning for villas, flats and offices.</p>
