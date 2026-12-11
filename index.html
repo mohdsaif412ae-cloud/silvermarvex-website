@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <meta charset="utf-8">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Silver Marvex</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -525,11 +527,16 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
     filter:drop-shadow(0 2px 0 rgba(255,255,255,.9)) drop-shadow(0 0 26px rgba(253,247,236,.95)) drop-shadow(0 14px 30px rgba(90,70,40,.22))}
   .splash-word b{font-weight:800;background:linear-gradient(180deg,#ea5157,#a3161d);-webkit-background-clip:text;background-clip:text;color:transparent}
 }
+
+/* v15: new logo (Dec 2026). Gunmetal version on cream, original chrome version on dark */
+html:not(.night) .logo img{filter:drop-shadow(0 1px 0 rgba(255,255,255,.7)) drop-shadow(0 4px 10px rgba(60,45,25,.18))}
+.night .logo img{content:url(assets/logo-dark.webp)}
+.night footer img[src*="logo-full"]{content:url(assets/logo-full-dark.webp)}
 </style>
 
 <script>if (location.hash === '#night') document.documentElement.classList.add('night');</script>
 <header class="hero-top" id="top-bar">
-  <a class="logo" href="#top" aria-label="Silver Marvex Technical Services, home"><img src="assets/logo.webp" alt="Silver Marvex Technical Services L.L.C" width="640" height="223"></a>
+  <a class="logo" href="#top" aria-label="Silver Marvex Technical Services, home"><img src="assets/logo.webp" alt="Silver Marvex Technical Services L.L.C" width="720" height="251"></a>
   <nav aria-label="Main">
     <a href="#services">Services<sup>11</sup></a>
     <a href="#hvac">How it's built</a>
@@ -790,7 +797,7 @@ html:not(.night) .hero-top nav a.cta{color:#fff;box-shadow:0 0 20px rgba(29,95,2
 
 <footer>
   <div class="wrap">
-    <img src="assets/logo-full.webp" alt="Silver Marvex Technical Services L.L.C, سلفر مارفيكس للخدمات الفنية ذ.م.م" width="900" height="381" loading="lazy">
+    <img src="assets/logo-full.webp" alt="Silver Marvex Technical Services L.L.C, سلفر مارفيكس للخدمات الفنية ذ.م.م" width="900" height="383" loading="lazy">
     <div class="meta"><b>Silver Marvex Technical Services L.L.C</b><span>Office A-037, Hor Al Anz, Dubai, United Arab Emirates</span><span>+971 50 119 9301</span></div>
     <div class="lic">DET licence 1670834<br>© 2026 Silver Marvex</div>
   </div>
