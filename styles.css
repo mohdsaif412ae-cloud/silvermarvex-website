@@ -66,9 +66,9 @@ header .btn { min-height: 46px; padding-inline: 20px }
 .hero .wrap { min-height: clamp(525px, 42.53vw, 820px); display: flex; flex-direction: column; align-items: start; justify-content: center; padding-block: 52px }
 .hero .eyebrow { color: white; margin-bottom: clamp(18px,1.5vw,28px); letter-spacing: .17em }
 .hero .eyebrow::before { background: #3199ff; width: 42px }
-h1 { font-size: clamp(64px, 5.95vw, 110px); line-height: 1.02; letter-spacing: -.043em; word-spacing: .025em; font-weight: 800 }
+h1 { font-size: clamp(58px, 5.05vw, 90px); line-height: 1.07; letter-spacing: -.043em; word-spacing: .025em; font-weight: 800 }
 h1 span { color: #3096ff }
-.intro { max-width: 26em; font-size: clamp(17px, 1.35vw, 23px); line-height: 1.58; color: #eff5ff; margin: clamp(20px, 1.6vw, 32px) 0 clamp(26px, 2.25vw, 44px) }
+.intro { max-width: 26em; font-size: clamp(17px, 1.23vw, 20px); line-height: 1.58; color: #eff5ff; margin: clamp(20px, 1.6vw, 32px) 0 clamp(26px, 2.25vw, 44px) }
 .actions { gap: 15px }
 .actions .btn:first-child { gap: 22px }
 .outline { border: 1px solid #ffffffa6; background: #ffffff0a }
@@ -173,7 +173,7 @@ footer p { color: #c3cfe1 }
   #nav a { height: 50px; border-top: 1px solid var(--line) }
   #nav [aria-current]::after { display: none }
   .rooftop { object-position: 89% top }
-  h1 { font-size: 6.6vw }
+  h1 { font-size: 6.1vw }
   .intro { max-width: 43vw }
   .hero .wrap { min-height: 475px; padding-block: 40px }
   .hero .eyebrow { font-size: 11px }
