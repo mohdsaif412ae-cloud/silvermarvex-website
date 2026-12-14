@@ -46,6 +46,7 @@
     <nav id="nav" aria-label="Main">
       <a href="#top" aria-current="location">Home</a>
       <a href="#services">Services</a>
+      <a href="#villa">Villa tour</a>
       <a href="#process">How it works</a>
       <a href="#sizing">AC calculator</a>
       <a href="#contact">Contact</a>
@@ -146,11 +147,77 @@
     </dialog>
   </section>
 
+  <section id="villa" class="band" aria-labelledby="villa-title">
+    <div class="wrap tour">
+      <div class="tour-head">
+        <p class="eyebrow">Interactive tour</p>
+        <h2 id="villa-title">Inside a Dubai villa</h2>
+        <p>Choose a number to explore each service.</p>
+      </div>
+      <div class="model" role="group" aria-label="Villa service locations">
+        <img src="assets/villa.webp" loading="lazy" decoding="async" width="1536" height="1024" alt="Cutaway of a villa with rooftop AC, a bedroom, bathroom, kitchen and living room">
+        <button style="left:27%;top:12%" aria-label="1. Rooftop AC" aria-pressed="true" aria-controls="area-0"><span>1</span></button>
+        <button style="left:48%;top:43%" aria-label="2. Bedroom flooring" aria-pressed="false" aria-controls="area-1"><span>2</span></button>
+        <button style="left:68%;top:34%" aria-label="3. Bathroom plumbing" aria-pressed="false" aria-controls="area-2"><span>3</span></button>
+        <button style="left:69%;top:59%" aria-label="4. Kitchen lighting" aria-pressed="false" aria-controls="area-3"><span>4</span></button>
+        <button style="left:29%;top:53%" aria-label="5. Living room finishes" aria-pressed="false" aria-controls="area-4"><span>5</span></button>
+      </div>
+      <div class="tour-card">
+        <div class="tour-controls">
+          <span id="tour-count">01 / 05</span>
+          <button class="round" aria-label="Previous location"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button class="round" aria-label="Next location"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <div id="area-0">
+            <h3>Rooftop AC</h3>
+            <p>Weak airflow upstairs? We check the filters, coils and ducts, then test how evenly the system cools each room.</p>
+            <a class="text-link" href="#contact" data-request="AC maintenance / repair">Request a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div id="area-1" hidden>
+            <h3>Bedroom flooring</h3>
+            <p>We fit timber flooring, repair damaged boards and finish the edges around wardrobes and door frames.</p>
+            <a class="text-link" href="#contact" data-request="Carpentry &amp; wood flooring">Request a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div id="area-2" hidden>
+            <h3>Bathroom plumbing</h3>
+            <p>We trace leaks, replace worn taps and fittings, and check drainage around the shower, bath and basin.</p>
+            <a class="text-link" href="#contact" data-request="Plumbing &amp; sanitary">Request a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div id="area-3" hidden>
+            <h3>Kitchen lighting</h3>
+            <p>We trace flickering lights and faulty switches, replace fittings and test each lighting circuit.</p>
+            <a class="text-link" href="#contact" data-request="Electrical repair">Request a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div id="area-4" hidden>
+            <h3>Living room finishes</h3>
+            <p>We repair damaged plaster, match paint finishes and fit wallpaper, including after electrical or AC work.</p>
+            <a class="text-link" href="#contact" data-request="Painting / plaster / tiling / wallpaper">Request a quote <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap band" id="process">
+    <img src="assets/survey.webp" alt="Illustration of a technician reviewing a villa plan with a homeowner" loading="lazy" width="1254" height="1254">
+    <div>
+      <p class="eyebrow">How it works</p>
+      <h2>From survey to handover</h2>
+      <ol class="steps">
+        <li><h3>Site survey</h3><p>We walk through the space with you, check the existing installation and agree on what needs work.</p></li>
+        <li><h3>Written quote</h3><p>We send the scope, materials, price and timeline by WhatsApp or email for your approval.</p></li>
+        <li><h3>Installation &amp; testing</h3><p>Our technicians carry out the work and test each system with you before handover.</p></li>
+        <li><h3>Ongoing care</h3><p>We can schedule maintenance visits around your building’s routine.</p></li>
+      </ol>
+    </div>
+  </section>
+
   <section class="tint band" id="equipment">
     <div class="wrap viewer">
       <div>
-        <p class="eyebrow">Inside the equipment</p>
-        <h2>Systems we service</h2>
+        <p class="eyebrow">Equipment explorer</p>
+        <h2>How it fits together</h2>
         <div class="seg" role="group" aria-label="Choose equipment">
           <button data-service="AC maintenance / repair" id="hvac" aria-pressed="true">Rooftop AC</button>
           <button data-service="Electromechanical equipment" id="pumps" aria-pressed="false">Pumps</button>
@@ -164,21 +231,49 @@
         <a class="text-link" id="maintenance" href="#contact">Ask about maintenance <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="machine">
-        <canvas role="img" aria-label="Interactive equipment assembly" width="900" height="540"></canvas>
-        <label for="assembly">Separate parts <input type="range" id="assembly" min="0" max="100" value="100" aria-label="Assembly progress"> Assembled</label>
+        <div class="drawing">
+          <canvas role="img" aria-label="Interactive equipment assembly" width="900" height="540"></canvas>
+        </div>
+        <label for="assembly">Parts <input type="range" id="assembly" min="0" max="100" value="100" aria-label="Assembly progress"> Assembled</label>
+        <button class="demo" id="demo">Play assembly</button>
       </div>
     </div>
   </section>
 
-  <section class="wrap band" id="process">
-    <p class="eyebrow">How it works</p>
-    <h2>From survey to handover</h2>
-    <ol class="steps">
-      <li><h3>Site survey</h3><p>We visit your property, inspect the existing installation and check access.</p></li>
-      <li><h3>Written quote</h3><p>You get the scope, materials, price and timeline by WhatsApp or email.</p></li>
-      <li><h3>Installation &amp; testing</h3><p>Our technicians carry out the work and test each system before handover.</p></li>
-      <li><h3>Ongoing care</h3><p>We can schedule servicing to keep your equipment running throughout the year.</p></li>
-    </ol>
+  <section class="wrap band" id="examples">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Before &amp; after</p>
+        <h2>See what changes</h2>
+      </div>
+      <div class="seg" role="group" aria-label="Select an example">
+        <button aria-pressed="true">Lobby fit-out</button>
+        <button aria-pressed="false">Plant room</button>
+      </div>
+    </div>
+    <figure>
+      <div class="comparison">
+        <div class="pair">
+          <img src="assets/difc-lobby-after.webp" alt="Finished reception with stone floors and recessed lighting" width="1376" height="768" loading="lazy">
+          <img src="assets/difc-lobby-before.webp" alt="Unfinished space with exposed ducts and concrete floors" width="1376" height="768" loading="lazy">
+        </div>
+        <div class="pair" hidden>
+          <img src="assets/hvac-plant-after.webp" alt="Refurbished plant room with insulated pipes and lighting" width="1376" height="768" loading="lazy">
+          <img src="assets/hvac-plant-before.webp" alt="Aging equipment and pipework" width="1376" height="768" loading="lazy">
+        </div>
+        <span class="before">Before</span><span class="after">After</span>
+        <div class="handle" aria-hidden="true"><span><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></span></div>
+        <input type="range" min="0" max="100" value="42" aria-label="Before and after image comparison" aria-valuetext="42% before, 58% after">
+      </div>
+      <figcaption>
+        <div aria-live="polite">
+          <p>From an open shell to a reception area with tiled floors, partitions and recessed lighting.</p>
+          <p hidden>From worn pipework to insulated lines, serviced pumps and better access for maintenance.</p>
+          <span class="small">Illustrative examples. Drag the divider or tap either side to compare.</span>
+        </div>
+        <a href="#contact" class="text-link" data-request="Interior fit-out">Discuss a similar job <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </figcaption>
+    </figure>
   </section>
 
   <section id="sizing" class="band tint">
@@ -228,6 +323,7 @@
 
   <section class="wrap band contact" id="contact">
     <div>
+      <img class="city" src="assets/dubai-skyline.webp" width="1376" height="768" loading="lazy" alt="Dubai skyline at night">
       <p class="eyebrow">Contact us</p>
       <h2>Request a quote</h2>
       <p class="lede">Tell us about the job on WhatsApp or call our Dubai team to arrange a visit.</p>
@@ -241,7 +337,8 @@
       <label>Area in Dubai<input id="qArea" name="area" placeholder="e.g. Al Qusais"></label>
       <label class="full">Service
         <select id="qService" name="service">
-          <option>AC installation</option>
+          <option>Interior fit-out</option>
+          <option selected>AC installation</option>
           <option>AC maintenance / repair</option>
           <option>Ventilation &amp; air filtration</option>
           <option>Electromechanical equipment</option>

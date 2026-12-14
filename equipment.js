@@ -203,7 +203,7 @@
   const canvas = document.querySelector('#equipment canvas');
   const ctx = canvas.getContext('2d');
   const range = document.querySelector('#assembly');
-  const buttons = [...document.querySelectorAll('#equipment button')];
+  const buttons = [...document.querySelectorAll('#equipment .seg button')];
   const images = new Map();
   let current = 'hvac';
   let visible = false;
@@ -233,8 +233,8 @@
     ctx.scale(scale, scale);
     ctx.translate(-x - w/2, -y - h/2);
     const final = photo(cfg.final);
-    if (a === 1 && final.naturalWidth) {
-      ctx.drawImage(final, 0, 0, 1536, 1024);
+    if (a === 1) {
+      if (final.naturalWidth) ctx.drawImage(final, 0, 0, 1536, 1024);
       return;
     }
     for (const part of cfg.parts) {
@@ -257,7 +257,36 @@
       ctx.globalAlpha = 1;
     }
   }
+  // Animate only on request. Wait for the current set of layers before playing.
+  const demo = document.getElementById('demo');
+  let playing = false;
+  let run = 0;
+  function stop() {
+    run++;
+    playing = false;
+    demo.textContent = 'Play assembly';
+  }
+  demo.onclick = async () => {
+    if (playing) return stop();
+    playing = true;
+    const token = ++run;
+    const scene = scenes[current];
+    demo.textContent = 'Loading parts…';
+    await Promise.allSettled(scene.parts.map(part => photo(part.src).decode()));
+    if (token !== run) return;
+    demo.textContent = 'Stop assembly';
+    const start = performance.now();
+    function animate(time) {
+      if (token !== run) return;
+      range.value = Math.min(100, (time - start) / 45);
+      refresh();
+      if (range.valueAsNumber < 100) requestAnimationFrame(animate);
+      else stop();
+    }
+    requestAnimationFrame(animate);
+  };
   function select(id) {
+    stop();
     current = id;
     for (const button of buttons) {
       button.setAttribute('aria-pressed', button.id === id);
@@ -270,11 +299,12 @@
     if (buttons.some(button => button.id === id)) select(id);
   }
   for (const button of buttons) button.onclick = () => select(button.id);
-  range.oninput = refresh;
+  range.oninput = () => { stop(); refresh(); };
   window.addEventListener('hashchange', fromHash);
   fromHash();
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;
+    if (!visible && playing) stop();
     refresh();
   }, {rootMargin: '350px'}).observe(canvas);
 })();

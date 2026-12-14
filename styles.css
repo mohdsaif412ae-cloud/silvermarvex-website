@@ -112,13 +112,10 @@ dialog .btn { margin-top: 24px }
 .viewer, .calc, .contact { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 7% }
 .viewer .seg { margin-block: 28px 20px }
 .text-link { margin-top: 16px; min-height: 44px }
-.machine { min-width: 0; background: white; padding: 18px; border-radius: 18px }
+.machine { min-width: 0; background: white; border-radius: 18px }
 canvas { display: block; width: 100% }
 .machine label { display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 700 }
 input[type=range] { height: 44px; cursor: pointer; flex: 1; min-width: 50px; margin: 0 }
-.steps { display: grid; grid-template-columns: repeat(4,1fr); gap: 4%; list-style: none; margin-top: 42px; counter-reset: step }
-.steps li { border-top: 1px solid var(--line); counter-increment: step }
-.steps li::before { content: counter(step, decimal-leading-zero); display: block; margin-block: 20px 12px; font-size: 18px; font-weight: 800; color: var(--blue) }
 .calc { margin-top: 40px; gap: 4%; align-items: stretch; grid-template-columns: 1.25fr 1fr }
 .calc-box, .result, .quote { border-radius: 18px; padding: clamp(24px,3vw,52px); background: white }
 .field { margin-bottom: 24px }
@@ -139,7 +136,6 @@ dd { text-align: right; font-weight: 700 }
 #calcWa { margin-top: auto }
 #calcWa[aria-disabled=true] { background: #475c77; cursor: default }
 .contact { grid-template-columns: 1fr 1.3fr; align-items: start }
-.contact > div { padding-top: 30px }
 .phone { color: var(--blue); font-size: clamp(22px,1.8vw,30px); margin: 32px 14px 20px 0; letter-spacing: -.02em; font-weight: 800 }
 .phone .icon { width: 24px }
 .contact > div p:not(.eyebrow,.lede) { display: flex; gap: 12px; align-items: center; padding-top: 12px; color: var(--muted) }
@@ -165,7 +161,6 @@ footer p { color: #c3cfe1 }
   .intro { max-width: 25em }
   .viewer, .contact { gap: 4% }
   .seg button { padding: 8px 12px }
-  .steps { gap: 22px }
 }
 @media (max-width: 950px) {
   :root { --header: 74px }
@@ -185,7 +180,7 @@ footer p { color: #c3cfe1 }
   .hero::after { background: linear-gradient(90deg,#061832ed,#071f40ca 43%,transparent 82%) }
   .actions .btn { padding-inline: 18px }
   .credentials li + li { margin-left: 14px; padding-left: 14px }
-  .viewer, .calc, .contact, .steps { grid-template-columns: 1fr 1fr; gap: 30px }
+  .viewer, .calc, .contact { grid-template-columns: 1fr 1fr; gap: 30px }
   .machine label { gap: 7px; font-size: 12px }
   .seg { gap: 6px }
   .seg button { font-size: 13px; padding: 7px 10px }
@@ -198,7 +193,6 @@ footer p { color: #c3cfe1 }
   .wrap { width: 89% }
   .viewer, .calc, .contact { grid-template-columns: minmax(0,1fr) }
   .viewer .seg, .calc { margin-top: 24px }
-  .contact > div { padding-top: 0 }
   #catalog { --columns: 2 }
   .rooftop { height: 65%; object-position: 97% top }
   .hero::after { background: linear-gradient(0deg,#071c38 35%,#071c38d9 47%,transparent 73%),linear-gradient(90deg,#071c384d,transparent 75%) }
@@ -212,7 +206,6 @@ footer p { color: #c3cfe1 }
   .credentials .icon { width: 17px; height: 17px }
   #expand { margin-right: 6px }
   .round { width: 44px; height: 44px }
-  .steps { margin-top: 26px }
   footer p { flex-basis: 100%; order: 3 }
   .quick:not([hidden]) { display: flex; gap: 10px; position: fixed; bottom: 0; left: 0; right: 0; z-index: 5; background: white; padding: 10px 5% calc(10px + env(safe-area-inset-bottom)); box-shadow: 0 -2px 18px #09244520 }
   .quick .btn { flex: 1; padding: 0; min-height: 46px; font-size: 14px; gap: 7px }
@@ -244,10 +237,6 @@ footer p { color: #c3cfe1 }
   #catalog.all { --columns: 1 }
   .service { aspect-ratio: 1.12 }
   .service h3 { font-size: 22px }
-  .steps { grid-template-columns: 1fr; gap: 20px }
-  .steps p { margin-top: 8px }
-  .steps li::before { float: left; margin: 0 12px 0 0; line-height: 24px }
-  .steps li { padding-top: 18px }
   .calc-box,.quote,.result { padding: 21px }
   .btn { padding-inline: 14px; font-size: 15px }
   .quote { gap: 9px }
@@ -263,6 +252,132 @@ footer p { color: #c3cfe1 }
   .actions .btn, .actions .btn:first-child { font-size: 13px }
   .btn { font-size: 14px }
   .seg button { padding-inline: 8px }
+}
+/* Interactive villa */
+#villa { background: #021123; color: white; overflow: hidden }
+.tour { display: grid; grid-template-columns: 36% 61%; column-gap: 3%; align-items: center }
+.tour-head { align-self: end }
+.tour-head .eyebrow, .tour .text-link { color: #80c5ff }
+.tour-head h2 { font-size: clamp(36px, 3.1vw, 54px); line-height: 1.12 }
+.tour p:not(.eyebrow) { color: #c6d6e9; max-width: 39ch; margin-top: 14px }
+.model { position: relative; grid-area: 1 / 2 / 3 / 3 }
+.model img { mask-image: linear-gradient(0deg, transparent, black 6%, black 98%, transparent) }
+.model button { position: absolute; transform: translate(-50%, -50%); height: 46px; width: 46px; display: grid; place-items: center; border-radius: 50% }
+.model span { display: grid; place-items: center; background: white; color: var(--ink); border: 2px solid white; font-size: 15px; font-weight: 800; width: 34px; height: 34px; border-radius: 50%; box-shadow: 0 0 0 6px #ffffff42, 0 3px 18px #08142a88; transition: transform .25s, background .2s }
+.model button:hover span { transform: scale(1.12) }
+.model button[aria-pressed=true] span { background: var(--blue); color: white; transform: scale(1.14); box-shadow: 0 0 0 6px #328aff73, 0 0 0 12px #328aff3b }
+.tour-card { margin-top: clamp(24px, 2.6vw, 48px); align-self: start; border-top: 1px solid #ffffff38 }
+.tour-controls { display: flex; align-items: center; gap: 10px; margin: 20px 0 15px }
+#tour-count { font-weight: 700; color: #80c5ff; font-size: 14px; font-variant-numeric: tabular-nums; letter-spacing: .11em; margin-right: auto }
+.tour-controls .round { border-color: #ffffff63 }
+.tour-card h3 { font-size: clamp(25px,2.1vw,34px) }
+.tour-card p { min-height: 4.8em }
+.tour .text-link { margin-top: 10px }
+
+/* Site visit */
+#process { display: grid; grid-template-columns: 46% 47%; gap: 7%; align-items: center }
+#process img { border-radius: 18px; aspect-ratio: 1; height: 100%; max-height: 670px }
+#process h2 { text-wrap: balance }
+.steps { list-style: none; margin-top: 34px; counter-reset: step }
+.steps li { position: relative; padding-left: 68px; counter-increment: step }
+.steps li + li { margin-top: 26px }
+.steps li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 46px; height: 46px; color: var(--blue); background: #eaf3ff; border-radius: 50%; font-weight: 800 }
+.steps li:not(:last-child)::after { content: ""; position: absolute; top: 50px; bottom: -22px; left: 22px; border-left: 1px dashed #abc7ef }
+.steps p { margin-top: 7px; font-size: 15px; max-width: 52ch }
+
+/* Equipment drawing */
+.machine { position: relative; border: 1px solid var(--line); padding: 0; overflow: hidden }
+.drawing { background: linear-gradient(90deg,#6490c016 1px,transparent 1px), linear-gradient(#6490c016 1px,transparent 1px); background-size: 30px 30px; border-bottom: 1px solid var(--line); padding: 16px }
+.drawing canvas { filter: drop-shadow(0 10px 8px #08204419) }
+.machine label { padding: 12px 5% 0 }
+.demo { display: block; margin: 0 auto 12px; min-height: 44px; color: var(--blue); font-size: 15px }
+.demo:hover { text-decoration: underline }
+
+/* Before and after */
+figure { margin: 0 }
+.comparison { --split: 42%; position: relative; border-radius: 18px; overflow: hidden; background: var(--ink); height: clamp(370px, 40vw, 660px) }
+.pair img, .comparison input[type=range] { position: absolute; inset: 0; width: 100%; height: 100% }
+.pair img:last-child { clip-path: inset(0 calc(100% - var(--split)) 0 0) }
+.comparison input[type=range] { opacity: 0; cursor: ew-resize; touch-action: pan-y; appearance: none }
+.comparison input::-webkit-slider-thumb { appearance: none; height: 100vh; width: 1px }
+.comparison input::-moz-range-thumb { border: 0; height: 100vh; width: 1px }
+.comparison:focus-within { outline: 3px solid #e3880c; outline-offset: 3px }
+.before, .after { position: absolute; top: 22px; background: #04142dcc; color: white; border-radius: 6px; font-size: 14px; font-weight: 700; padding: 6px 14px }
+.before { left: 22px }
+.after { right: 22px }
+.handle { position: absolute; left: var(--split); top: 0; height: 100%; width: 3px; background: white; transform: translateX(-50%); display: grid; place-content: center; box-shadow: 0 0 8px #020e2452 }
+.handle span { display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; background: white; color: var(--blue); border-radius: 50%; box-shadow: 0 3px 16px #02112333 }
+figcaption { display: flex; align-items: start; justify-content: space-between; gap: 28px; margin-top: 22px }
+figcaption p { font-weight: 700; margin-bottom: 5px }
+figcaption .text-link { flex: none; margin: 0 }
+
+/* Room photos and contact */
+#room { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); align-items: stretch }
+#room button { padding: 0 0 7px; overflow: hidden; font-size: 13px }
+#room button::before { content: ""; display: block; aspect-ratio: 1.5; margin-bottom: 6px; background: url(assets/rooms.webp) 0 0 / 200% 200% }
+#room button:nth-child(2)::before { background-position: 100% 0 }
+#room button:nth-child(3)::before { background-position: 0 100% }
+#room button:nth-child(4)::before { background-position: 100% 100% }
+#room button[aria-pressed=true] { box-shadow: 0 0 0 1px var(--blue) }
+.city { height: clamp(180px,16vw,300px); margin-bottom: 28px; border-radius: 16px }
+.contact > div { padding-top: 0 }
+.contact .phone { margin-top: 20px; margin-bottom: 4px }
+
+@media (max-width: 1280px) {
+  #nav { gap: 1.65vw }
+  .tour { grid-template-columns: 39% 58% }
+  .tour-card p { min-height: 6.4em }
+  #room { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  #room button::before { max-height: 105px; aspect-ratio: 1.75; background-size: 200% auto }
+  #room button:nth-child(-n+2)::before { background-position-y: 10% }
+  #room button:nth-child(n+3)::before { background-position-y: 90% }
+  .result { justify-content: center }
+  #calcWa { margin-top: 0 }
+}
+@media (max-width: 950px) {
+  #nav { gap: 0 }
+  .tour { grid-template-columns: 1fr; gap: 22px }
+  .tour-head { text-align: center }
+  .tour-head .eyebrow { justify-content: center }
+  .tour-head .eyebrow::after { content:""; width:35px; height:3px; background: currentColor }
+  .model { grid-area: auto; width: min(100%,630px); margin: auto }
+  .tour p:not(.eyebrow) { max-width: none }
+  .tour-card { position: relative; margin: 0 auto; width: min(100%,630px); padding-top: 22px }
+  .tour-controls { margin: 0; position: absolute; right: 0; top: 18px }
+  #tour-count { display: none }
+  .tour-card h3 { margin-right: 108px; min-height: 36px; display: flex; align-items: center }
+  .tour-card p { min-height: 3.2em }
+  #process { gap: 4%; grid-template-columns: 43% 53% }
+  #process img { height: auto; aspect-ratio: .7; object-position: 32% center }
+  .steps li { padding-left: 54px }
+  .steps li + li { margin-top: 20px }
+  .steps li::before { width: 39px; height: 39px; font-size: 14px }
+  .steps li:not(:last-child)::after { left: 19px; top: 42px; bottom: -16px }
+}
+@media (max-width: 760px) {
+  #process { grid-template-columns: minmax(0,1fr); gap: 30px }
+  #process img { aspect-ratio: 1.28; object-position: center 35% }
+  #examples .section-head, figcaption { flex-direction: column; align-items: start; gap: 18px }
+  figcaption { gap: 4px }
+  .comparison { height: clamp(265px,70vw,390px) }
+  .pair img { object-position: 40% center }
+  .handle span { width: 46px; height: 46px }
+  .before, .after { top: 12px; font-size: 12px; padding: 5px 10px }
+  .before { left: 12px }
+  .after { right: 12px }
+  .tour-card p { min-height: 4.8em }
+  .model span { width: 28px; height: 28px; font-size: 13px }
+  .tour-card h3 { font-size: 21px }
+  .tour { gap: 20px }
+  .tour-head h2 { font-size: 32px }
+  .tour-head p:not(.eyebrow) { font-size: 15px }
+  .model img { mask-image: none }
+  .machine { padding: 0 }
+  #room button::before { max-height: none }
+}
+@media (max-width: 410px) {
+  .tour-card h3 { min-height: 48px }
+  .model { width: 108%; margin-left: -4% }
 }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto }

@@ -64,6 +64,54 @@
   new ResizeObserver(updateControls).observe(list);
   updateControls();
 
+  // Keep the markers, location details and the quote link in sync.
+  const markers = [...document.querySelectorAll('.model button')];
+  let selected = 0;
+  function showLocation(index) {
+    selected = (index + markers.length) % markers.length;
+    markers.forEach((marker, i) => {
+      marker.setAttribute('aria-pressed', i === selected);
+      q(marker.getAttribute('aria-controls')).hidden = i !== selected;
+    });
+    q('tour-count').textContent = [selected + 1, markers.length]
+      .map(number => String(number).padStart(2, '0')).join(' / ');
+  }
+  markers.forEach((marker, i) => marker.onclick = () => showLocation(i));
+  document.querySelectorAll('.tour-controls button').forEach((button, i) => {
+    button.onclick = () => showLocation(selected + (i ? 1 : -1));
+  });
+
+  const comparison = document.querySelector('.comparison');
+  const reveal = comparison.querySelector('input');
+  function updateSplit() {
+    comparison.querySelector('.before').hidden = reveal.value < 24;
+    comparison.querySelector('.after').hidden = reveal.value > 76;
+    comparison.style.setProperty('--split', reveal.value + '%');
+    reveal.setAttribute('aria-valuetext', reveal.value + '% before, ' + (100 - reveal.value) + '% after');
+  }
+  reveal.oninput = updateSplit;
+  updateSplit();
+  const examples = document.querySelectorAll('#examples button');
+  const captions = document.querySelectorAll('figcaption p');
+  const pairs = comparison.querySelectorAll('.pair');
+  examples.forEach((button, index) => {
+    button.onclick = () => {
+      examples.forEach((item, i) => {
+        item.setAttribute('aria-pressed', i === index);
+        captions[i].hidden = pairs[i].hidden = i !== index;
+      });
+      document.querySelector('figcaption a').dataset.request = index ? 'Electromechanical equipment' : 'Interior fit-out';
+      reveal.value = 42;
+      updateSplit();
+    };
+  });
+  for (const link of document.querySelectorAll('[data-request]')) {
+    link.onclick = () => {
+      q('qService').value = link.dataset.request;
+      updateQuote();
+    };
+  }
+
   const WA = 'https://wa.me/971501199301';
   const enc = encodeURIComponent;
   const dialog = document.querySelector('dialog');
@@ -82,7 +130,7 @@
     };
   }
   q('maintenance').onclick = () => {
-    q('qService').value = document.querySelector('#equipment button[aria-pressed="true"]').dataset.service;
+    q('qService').value = document.querySelector('#equipment .seg button[aria-pressed="true"]').dataset.service;
     updateQuote();
   };
   q('close').onclick = () => dialog.close();
